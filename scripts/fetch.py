@@ -124,37 +124,67 @@ def source_football_data(debut, fin):
     token = os.environ.get("FOOTBALL_DATA_TOKEN")
     if not token and not FIXTURES:
         return [], "ignorée (pas de FOOTBALL_DATA_TOKEN)"
-    out = []
+    out, erreurs = [], []
     for code, comp in FD_COMPETITIONS.items():
-        url = (f"https://api.football-data.org/v4/competitions/{code}/matches"
-               f"?dateFrom={debut:%Y-%m-%d}&dateTo={fin:%Y-%m-%d}")
+        # Pas de dateFrom/dateTo : l'offre gratuite plafonne la période demandée.
+        # On prend tous les matchs à venir de la saison et on filtre ensuite.
+        url = f"https://api.football-data.org/v4/competitions/{code}/matches?status=SCHEDULED,TIMED"
         try:
             data = get_json(url, {"X-Auth-Token": token or ""}, f"fd_{code}")
-        except Exception as e:  # compétition hors abonnement, quota...
-            log(f"football-data {code}: {e}")
+        except Exception as e:  # compétition hors abonnement, quota, token invalide...
+            erreurs.append(f"{code} {erreur_http(e)}")
+            log(f"football-data {code}: {erreur_http(e)}")
             continue
         for m in (data or {}).get("matches", []):
             if m.get("status") in ("FINISHED", "CANCELLED", "AWARDED"):
+                continue
+            if not (debut <= parse_iso(m["utcDate"]) <= fin):
                 continue
             dom, ext = (m.get("homeTeam") or {}).get("name"), (m.get("awayTeam") or {}).get("name")
             if not dom or not ext:  # tour à élimination pas encore tiré
                 continue
             out.append(faire_match("foot", comp, parse_iso(m["utcDate"]), dom, ext, "football-data"))
-    return out, f"ok ({len(out)})"
+    return out, f"{len(out)} matchs" + resumer_erreurs(erreurs)
+
+
+def erreur_http(e):
+    """Message d'erreur lisible, avec le début de la réponse du serveur s'il y en a une."""
+    if hasattr(e, "code"):
+        try:
+            corps = e.read().decode()[:160]
+        except Exception:
+            corps = ""
+        return f"HTTP {e.code} {corps}".strip()
+    return str(e)[:160]
+
+
+def tranches(debut, fin, jours=7):
+    d = debut
+    while d < fin:
+        yield d, min(d + timedelta(days=jours), fin)
+        d += timedelta(days=jours + 1)
 
 
 def source_espn(debut, fin):
     out, erreurs = [], []
     for (sport_espn, ligue), (sport, comp) in ESPN_LIGUES.items():
-        url = (f"https://site.api.espn.com/apis/site/v2/sports/{sport_espn}/{ligue}/scoreboard"
-               f"?dates={debut:%Y%m%d}-{fin:%Y%m%d}&limit=500")
-        try:
-            data = get_json(url, cle_fixture=f"espn_{ligue}")
-        except Exception as e:
-            erreurs.append(ligue)
-            log(f"ESPN {ligue}: {e}")
-            continue
-        for ev in (data or {}).get("events", []):
+        evenements, echec = [], None
+        if FIXTURES:
+            data = get_json("", cle_fixture=f"espn_{ligue}")
+            evenements = (data or {}).get("events", [])
+        else:
+            # Périodes courtes : une période de 120 jours d'un coup peut être refusée ou tronquée.
+            for d1, d2 in tranches(debut, fin):
+                url = (f"https://site.api.espn.com/apis/site/v2/sports/{sport_espn}/{ligue}/scoreboard"
+                       f"?dates={d1:%Y%m%d}-{d2:%Y%m%d}&limit=300")
+                try:
+                    evenements += (get_json(url) or {}).get("events", [])
+                except Exception as e:
+                    echec = erreur_http(e)
+        if echec and not evenements:
+            erreurs.append(f"{ligue} {echec}")
+            log(f"ESPN {ligue}: {echec}")
+        for ev in evenements:
             etat = ((ev.get("status") or {}).get("type") or {}).get("state")
             if etat == "post":
                 continue
@@ -167,8 +197,18 @@ def source_espn(debut, fin):
             if not nd or not ne or "TBD" in (nd + ne):
                 continue
             out.append(faire_match(sport, comp, parse_iso(ev["date"]), nd, ne, "espn"))
-    statut = f"ok ({len(out)})" + (f", échecs : {', '.join(erreurs)}" if erreurs else "")
-    return out, statut
+    return out, f"{len(out)} matchs" + resumer_erreurs(erreurs)
+
+
+def resumer_erreurs(erreurs):
+    """Regroupe les ligues qui ont échoué avec le même message."""
+    if not erreurs:
+        return ""
+    par_msg = {}
+    for e in erreurs:
+        ligue, _, msg = e.partition(" ")
+        par_msg.setdefault(msg, []).append(ligue)
+    return ", échecs : " + " ; ".join(f"{', '.join(l)} → {m}" for m, l in par_msg.items())
 
 
 def source_manuel():
@@ -210,7 +250,7 @@ def main():
     tous = []
     # Ordre = priorité en cas de doublon (le manuel gagne, puis football-data, puis ESPN)
     manuels, corrections = source_manuel()
-    statuts["manuel"] = f"ok ({len(manuels)})"
+    statuts["manuel"] = f"{len(manuels)} matchs"
     fd, statuts["football-data"] = source_football_data(debut, fin)
     espn, statuts["espn"] = source_espn(debut, fin)
     tous = manuels + fd + espn
@@ -249,8 +289,17 @@ def main():
     SORTIE.write_text(json.dumps(resultat, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"{len(matchs)} matchs écrits dans {SORTIE.relative_to(RACINE)} — {statuts}")
 
+    # Résumé lisible sur la page du workflow (onglet Actions)
+    resume = os.environ.get("GITHUB_STEP_SUMMARY")
+    if resume:
+        with open(resume, "a", encoding="utf-8") as f:
+            f.write("### Sources\n" + "".join(f"- **{k}** : {v}\n" for k, v in statuts.items()))
+            f.write(f"\n{len(matchs)} matchs au total\n")
+
     if not fd and not espn and not FIXTURES:
         log("ATTENTION : aucune source automatique n'a répondu")
+        # On publie quand même les matchs manuels, mais le workflow passe en rouge pour le signaler
+        Path(os.environ.get("GITHUB_ENV", "/dev/null")).open("a").write("COLLECTE_KO=1\n")
 
 
 if __name__ == "__main__":

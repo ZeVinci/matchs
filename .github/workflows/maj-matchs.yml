@@ -39,3 +39,8 @@ jobs:
           git add docs/matchs.json
           git commit -m "Mise à jour des matchs"
           git push
+      - name: Vérification
+        if: env.COLLECTE_KO == '1'
+        run: |
+          echo "::error::Ni football-data ni ESPN n'ont renvoyé de match. Voir le résumé des sources."
+          exit 1

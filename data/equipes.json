@@ -1,32 +1,165 @@
 {
   "_info": "Nom affiché -> variantes rencontrées dans les sources (football-data.org, ESPN). Ajoute une équipe ici si l'app ne la reconnaît pas.",
   "foot": {
-    "PSG": ["Paris Saint-Germain FC", "Paris Saint-Germain", "Paris SG", "PSG"],
-    "Naples": ["SSC Napoli", "Napoli", "Naples"],
-    "Inter": ["FC Internazionale Milano", "Internazionale", "Inter Milan", "Inter"],
-    "Milan": ["AC Milan", "Milan"],
-    "Côme": ["Como 1907", "Como", "Côme"],
-    "Roma": ["AS Roma", "Roma"],
-    "Lazio": ["SS Lazio", "Lazio"],
-    "Juventus": ["Juventus FC", "Juventus"],
-    "Atalanta": ["Atalanta BC", "Atalanta"],
-    "Barcelone": ["FC Barcelona", "Barcelona", "Barcelone"],
-    "Real Madrid": ["Real Madrid CF", "Real Madrid"],
-    "Atlético": ["Club Atlético de Madrid", "Atlético Madrid", "Atletico Madrid", "Atlético de Madrid", "Atlético"],
-    "Bayern": ["FC Bayern München", "Bayern Munich", "Bayern München", "Bayern"],
-    "Dortmund": ["Borussia Dortmund", "Dortmund"],
-    "Arsenal": ["Arsenal FC", "Arsenal"],
-    "Manchester City": ["Manchester City FC", "Manchester City"],
-    "Liverpool": ["Liverpool FC", "Liverpool"],
-    "Chelsea": ["Chelsea FC", "Chelsea"],
-    "Marseille": ["Olympique de Marseille", "Marseille"],
-    "France": ["France"],
-    "Italie": ["Italy", "Italie"]
+    "PSG": [
+      "Paris Saint-Germain FC",
+      "Paris Saint-Germain",
+      "Paris SG",
+      "PSG"
+    ],
+    "Naples": [
+      "SSC Napoli",
+      "Napoli",
+      "Naples"
+    ],
+    "Inter": [
+      "FC Internazionale Milano",
+      "Internazionale",
+      "Inter Milan",
+      "Inter"
+    ],
+    "Milan": [
+      "AC Milan",
+      "Milan"
+    ],
+    "Côme": [
+      "Como 1907",
+      "Como",
+      "Côme"
+    ],
+    "Roma": [
+      "AS Roma",
+      "Roma"
+    ],
+    "Lazio": [
+      "SS Lazio",
+      "Lazio"
+    ],
+    "Juventus": [
+      "Juventus FC",
+      "Juventus"
+    ],
+    "Atalanta": [
+      "Atalanta BC",
+      "Atalanta"
+    ],
+    "Barcelone": [
+      "FC Barcelona",
+      "Barcelona",
+      "Barcelone"
+    ],
+    "Real Madrid": [
+      "Real Madrid CF",
+      "Real Madrid"
+    ],
+    "Atlético": [
+      "Club Atlético de Madrid",
+      "Atlético Madrid",
+      "Atletico Madrid",
+      "Atlético de Madrid",
+      "Atlético"
+    ],
+    "Bayern": [
+      "FC Bayern München",
+      "Bayern Munich",
+      "Bayern München",
+      "Bayern"
+    ],
+    "Dortmund": [
+      "Borussia Dortmund",
+      "Dortmund"
+    ],
+    "Arsenal": [
+      "Arsenal FC",
+      "Arsenal"
+    ],
+    "Manchester City": [
+      "Manchester City FC",
+      "Manchester City"
+    ],
+    "Liverpool": [
+      "Liverpool FC",
+      "Liverpool"
+    ],
+    "Chelsea": [
+      "Chelsea FC",
+      "Chelsea"
+    ],
+    "Marseille": [
+      "Olympique de Marseille",
+      "Marseille"
+    ],
+    "France": [
+      "France"
+    ],
+    "Italie": [
+      "Italy",
+      "Italie"
+    ],
+    "Lyon": [
+      "Olympique Lyonnais",
+      "Lyon"
+    ],
+    "Lille": [
+      "LOSC Lille",
+      "Lille OSC",
+      "Lille"
+    ],
+    "Monaco": [
+      "AS Monaco FC",
+      "AS Monaco",
+      "Monaco"
+    ],
+    "Rennes": [
+      "Stade Rennais FC 1901",
+      "Stade Rennais",
+      "Rennes"
+    ],
+    "Lens": [
+      "Racing Club de Lens",
+      "RC Lens",
+      "Lens"
+    ],
+    "Nice": [
+      "OGC Nice",
+      "Nice"
+    ],
+    "Leverkusen": [
+      "Bayer 04 Leverkusen",
+      "Bayer Leverkusen",
+      "Leverkusen"
+    ],
+    "Tottenham": [
+      "Tottenham Hotspur FC",
+      "Tottenham Hotspur",
+      "Tottenham"
+    ],
+    "Manchester United": [
+      "Manchester United FC",
+      "Manchester United"
+    ],
+    "Newcastle": [
+      "Newcastle United FC",
+      "Newcastle United",
+      "Newcastle"
+    ],
+    "Fiorentina": [
+      "ACF Fiorentina",
+      "Fiorentina"
+    ],
+    "Bologne": [
+      "Bologna FC 1909",
+      "Bologna"
+    ]
   },
   "rugby": {
-    "France": ["France"]
+    "France": [
+      "France"
+    ]
   },
   "basket": {
-    "France": ["France"]
+    "France": [
+      "France"
+    ]
   }
 }

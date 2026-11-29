@@ -1,35 +1,36 @@
 "use strict";
-const { REGLES_DEFAUT, filtrer } = window.Filtre;
-const CLE = "mesMatchs.regles.v1";
-const SPORTS = { foot: "⚽ Foot", rugby: "🏉 Rugby", basket: "🏀 Basket", tous: "Tous sports" };
+const { PREFS_DEFAUT, filtrer, etat, basculer, norm } = window.Filtre;
+const CLE = "mesMatchs.prefs.v2";
 const EMOJI = { foot: "⚽", rugby: "🏉", basket: "🏀" };
+const SPORTS_FRANCE = { foot: "⚽ Foot", rugby: "🏉 Rugby", basket: "🏀 Basket" };
 const TZ = "Europe/Paris";
 
-let donnees = { matchs: [], competitions: {}, equipes: {} };
-let regles = chargerRegles();
+let donnees = { matchs: [], competitions: {} };
+let prefs = chargerPrefs();
+const ouvertes = new Set(); // compétitions dépliées dans les Réglages
 
 // ---------- Stockage ----------
-function chargerRegles() {
+function chargerPrefs() {
   try {
-    const r = JSON.parse(localStorage.getItem(CLE));
-    if (Array.isArray(r)) return r;
+    const p = JSON.parse(localStorage.getItem(CLE));
+    if (p && typeof p === "object" && p.competitions) return p;
   } catch (e) {}
-  return structuredClone(REGLES_DEFAUT);
+  return structuredClone(PREFS_DEFAUT);
 }
 function sauver() {
-  try { localStorage.setItem(CLE, JSON.stringify(regles)); } catch (e) {}
+  try { localStorage.setItem(CLE, JSON.stringify(prefs)); } catch (e) {}
   afficherListe();
 }
 
 // ---------- Utilitaires ----------
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const jourCle = d => d.toLocaleDateString("fr-CA", { timeZone: TZ }); // AAAA-MM-JJ
+const jourCle = d => d.toLocaleDateString("fr-CA", { timeZone: TZ });
 const heure = d => d.toLocaleTimeString("fr-FR", { timeZone: TZ, hour: "2-digit", minute: "2-digit" });
 
 function libelleJour(d) {
-  const auj = jourCle(new Date()), dem = jourCle(new Date(Date.now() + 864e5)), k = jourCle(d);
-  if (k === auj) return "Aujourd'hui";
-  if (k === dem) return "Demain";
+  const k = jourCle(d);
+  if (k === jourCle(new Date())) return "Aujourd'hui";
+  if (k === jourCle(new Date(Date.now() + 864e5))) return "Demain";
   return d.toLocaleDateString("fr-FR", { timeZone: TZ, weekday: "long", day: "numeric", month: "long" });
 }
 
@@ -38,6 +39,7 @@ function classeChaine(c) {
   if (n.includes("canal")) return "c-canal";
   if (n.includes("dazn")) return "c-dazn";
   if (n.includes("bein")) return "c-bein";
+  if (n.includes("ligue 1")) return "c-l1";
   if (n.startsWith("tf1")) return "c-tf1";
   if (n.startsWith("france")) return "c-france";
   return "";
@@ -48,40 +50,38 @@ function dans(d) {
   if (min < 0) return "en cours";
   if (min < 60) return `dans ${min} min`;
   const h = Math.round(min / 60);
-  if (h < 36) return `dans ${h} h`;
-  return `dans ${Math.round(h / 24)} j`;
+  return h < 36 ? `dans ${h} h` : `dans ${Math.round(h / 24)} j`;
 }
 
 // ---------- Liste ----------
 function afficherListe() {
-  const retenus = filtrer(donnees.matchs, regles);
-  const ids = new Set(retenus.map(r => r.match.id));
+  const retenus = filtrer(donnees.matchs, prefs);
   const voirTout = document.getElementById("voir-tout").checked;
   const lignes = voirTout
-    ? donnees.matchs.map(m => retenus.find(r => r.match.id === m.id) || { match: m, regles: [], autre: true })
+    ? donnees.matchs.map(m => retenus.find(r => r.match === m) || { match: m, raison: "", autre: true })
     : retenus;
 
-  const prochain = retenus[0];
-  document.getElementById("prochain").innerHTML = prochain ? (() => {
-    const m = prochain.match, d = new Date(m.date);
+  const p = retenus[0];
+  document.getElementById("prochain").innerHTML = p ? (() => {
+    const m = p.match, d = new Date(m.date);
     return `<div class="bloc"><div class="etiquette">Prochain match</div>
       <div class="affiche">${EMOJI[m.sport] || ""} ${esc(m.domicile)} – ${esc(m.exterieur)}</div>
       <div class="quand">${esc(libelleJour(d))}${m.heure_inconnue ? "" : " · " + heure(d)} · <b>${esc(m.diffuseur)}</b>${m.heure_inconnue ? "" : " · " + dans(d)}</div></div>`;
   })() : "";
 
   if (!lignes.length) {
-    document.getElementById("liste").innerHTML = `<p class="vide">Aucun match ne correspond à tes règles pour l'instant.</p>`;
+    document.getElementById("liste").innerHTML = `<p class="vide">Aucun match ne correspond à tes réglages pour l'instant.</p>`;
     return;
   }
   let html = "", jourCourant = "";
-  for (const { match: m, regles: rs, autre } of lignes) {
+  for (const { match: m, raison, autre } of lignes) {
     const d = new Date(m.date), k = jourCle(d);
     if (k !== jourCourant) { jourCourant = k; html += `<div class="jour">${esc(libelleJour(d))}</div>`; }
     const comp = donnees.competitions[m.competition]?.nom || m.competition;
     html += `<div class="match${autre ? " autre" : ""}">
       <div class="heure">${m.heure_inconnue ? "—" : heure(d)}<small>${EMOJI[m.sport] || ""}</small></div>
       <div><div class="equipes">${esc(m.domicile)} – ${esc(m.exterieur)}</div>
-        <div class="meta">${esc(comp)}${rs.length ? ` · <span class="regle">${esc(rs.join(", "))}</span>` : ""}</div></div>
+        <div class="meta">${esc(comp)}${raison ? ` · <span class="regle">${esc(raison)}</span>` : ""}</div></div>
       <div class="chaine ${classeChaine(m.diffuseur)}">${esc(m.diffuseur)}${m.note ? `<small>${esc(m.note)}</small>` : ""}</div>
     </div>`;
   }
@@ -89,121 +89,88 @@ function afficherListe() {
 }
 
 // ---------- Réglages ----------
-function competitionsDuSport(sport) {
-  return Object.entries(donnees.competitions).filter(([, c]) => sport === "tous" || !sport || c.sport === sport);
+function afficherFrance() {
+  document.getElementById("france").innerHTML = Object.entries(SPORTS_FRANCE).map(([s, lib]) =>
+    `<button class="puce ${prefs.france?.[s] ? "tous" : ""}" data-sport="${s}">${prefs.france?.[s] ? "✓ " : ""}${lib}</button>`).join("");
 }
 
-function resume(r) {
-  const comps = r.competitions?.length ? r.competitions.map(c => donnees.competitions[c]?.nom || c).join(", ") : "toutes compétitions";
-  const eq = r.equipes?.length ? (r.mode === "deux" ? "2 équipes parmi " : "") + r.equipes.join(", ") : "toutes équipes";
-  return `${SPORTS[r.sport] || ""} · ${comps} · ${eq}`;
+function equipesDe(comp) {
+  // Équipes engagées (selon la collecte) + celles déjà choisies, même si absentes de la liste
+  const liste = [...(donnees.competitions[comp]?.equipes || [])];
+  const c = prefs.competitions?.[comp] || {};
+  for (const e of [...(c.tous || []), ...(c.chocs || [])]) if (!liste.includes(e)) liste.push(e);
+  return liste.sort((a, b) => norm(a).localeCompare(norm(b)));
 }
 
-function afficherRegles(ouverte = -1) {
-  const el = document.getElementById("regles");
-  el.innerHTML = regles.map((r, i) => `
-    <details class="regle-edit" data-i="${i}" ${i === ouverte ? "open" : ""}>
-      <summary>
-        <input type="checkbox" class="interrupteur" data-champ="actif" ${r.actif === false ? "" : "checked"} title="Activer">
-        <span class="titre">${esc(r.nom || "Sans nom")}<span class="resume">${esc(resume(r))}</span></span>
-      </summary>
+function resumeComp(comp) {
+  const c = prefs.competitions?.[comp] || {};
+  const parts = [];
+  if (c.tous?.length) parts.push("★ " + c.tous.join(", "));
+  if (c.chocs?.length) parts.push(`⚔ ${c.chocs.length} équipe${c.chocs.length > 1 ? "s" : ""}`);
+  return parts.join(" · ") || "rien de suivi";
+}
+
+function afficherCompetitions() {
+  const comps = Object.entries(donnees.competitions).filter(([, c]) => c.clubs);
+  // Si les données ne sont pas encore chargées, montrer au moins les compétitions déjà réglées
+  if (!comps.length) Object.keys(prefs.competitions || {}).forEach(k => comps.push([k, { nom: k }]));
+  document.getElementById("competitions").innerHTML = comps.map(([k, c]) => {
+    const equipes = equipesDe(k);
+    return `<details class="regle-edit" data-comp="${k}" ${ouvertes.has(k) ? "open" : ""}>
+      <summary><span class="titre">${esc(c.nom)}<span class="resume">${esc(resumeComp(k))}</span></span><span class="chevron">›</span></summary>
       <div class="corps">
-        <label class="champ">Nom<input type="text" data-champ="nom" value="${esc(r.nom)}"></label>
-        <label class="champ">Sport
-          <select data-champ="sport">${Object.entries(SPORTS).map(([k, v]) => `<option value="${k}" ${r.sport === k ? "selected" : ""}>${v}</option>`).join("")}</select>
-        </label>
-        <label class="champ">Condition
-          <select data-champ="mode">
-            <option value="une" ${r.mode !== "deux" ? "selected" : ""}>Au moins une équipe de la liste</option>
-            <option value="deux" ${r.mode === "deux" ? "selected" : ""}>Choc : les deux équipes sont dans la liste</option>
-          </select>
-        </label>
-        <div class="champ"><label class="champ">Compétitions</label>
-          <div class="puces">${competitionsDuSport(r.sport).map(([k, c]) =>
-            `<button class="puce ${r.competitions?.includes(k) ? "on" : ""}" data-comp="${k}">${esc(c.nom)}</button>`).join("")}</div>
-        </div>
-        <div class="champ"><label class="champ">Équipes</label>
-          <div class="puces">${(r.equipes || []).map((e, j) =>
-            `<button class="puce on" data-suppr-eq="${j}">${esc(e)}<span class="x">✕</span></button>`).join("")}</div>
-          <div class="ajout"><input type="text" list="equipes-connues" placeholder="Ajouter une équipe…" data-nouvelle-eq><button data-ajout-eq>Ajouter</button></div>
-        </div>
-        <button class="suppr" data-suppr-regle>Supprimer cette règle</button>
+        ${equipes.length ? `<div class="puces">${equipes.map(e => {
+          const s = etat(prefs, k, e);
+          return `<button class="puce ${s}" data-equipe="${esc(e)}">${s === "tous" ? "★ " : s === "chocs" ? "⚔ " : ""}${esc(e)}</button>`;
+        }).join("")}</div>` : `<p class="aide">La liste des équipes arrivera avec la prochaine collecte.</p>`}
+        ${(prefs.competitions?.[k]?.tous?.length || prefs.competitions?.[k]?.chocs?.length)
+          ? `<button class="lien" data-effacer>Tout désélectionner</button>` : ""}
       </div>
-    </details>`).join("");
+    </details>`;
+  }).join("");
 }
 
-function majDatalist() {
-  const noms = new Set(Object.values(donnees.equipes || {}).flat());
-  donnees.matchs.forEach(m => { noms.add(m.domicile); noms.add(m.exterieur); });
-  document.getElementById("equipes-connues").innerHTML = [...noms].sort((a, b) => a.localeCompare(b, "fr"))
-    .map(n => `<option value="${esc(n)}">`).join("");
-}
+function afficherReglages() { afficherFrance(); afficherCompetitions(); }
 
 function brancherReglages() {
-  const el = document.getElementById("regles");
-  const idx = t => +t.closest("details").dataset.i;
-
-  el.addEventListener("change", e => {
-    const t = e.target, champ = t.dataset.champ;
-    if (!champ) return;
-    const i = idx(t), r = regles[i];
-    if (champ === "actif") r.actif = t.checked;
-    else r[champ] = t.value;
-    if (champ === "sport") r.competitions = (r.competitions || []).filter(c => r.sport === "tous" || donnees.competitions[c]?.sport === r.sport);
-    sauver();
-    if (champ !== "nom") afficherRegles(champ === "actif" ? -1 : i);
-    else t.closest("details").querySelector(".titre").firstChild.textContent = r.nom;
-  });
-  el.addEventListener("click", e => {
-    const t = e.target.closest("button, .interrupteur");
-    if (!t) return;
-    if (t.classList.contains("interrupteur")) { e.stopPropagation(); return; }
-    e.preventDefault();
-    const i = idx(t), r = regles[i];
-    if (t.dataset.comp) {
-      r.competitions = r.competitions || [];
-      const k = t.dataset.comp, p = r.competitions.indexOf(k);
-      p >= 0 ? r.competitions.splice(p, 1) : r.competitions.push(k);
-    } else if (t.dataset.supprEq !== undefined) {
-      r.equipes.splice(+t.dataset.supprEq, 1);
-    } else if (t.hasAttribute("data-ajout-eq")) {
-      const inp = t.parentElement.querySelector("input");
-      const v = inp.value.trim();
-      if (!v) return;
-      r.equipes = r.equipes || [];
-      if (!r.equipes.includes(v)) r.equipes.push(v);
-    } else if (t.hasAttribute("data-suppr-regle")) {
-      if (!confirm(`Supprimer la règle « ${r.nom} » ?`)) return;
-      regles.splice(i, 1); sauver(); afficherRegles(); return;
-    }
-    sauver(); afficherRegles(i);
-  });
-  el.addEventListener("keydown", e => {
-    if (e.key === "Enter" && e.target.hasAttribute("data-nouvelle-eq")) {
-      e.preventDefault(); e.target.parentElement.querySelector("button").click();
-    }
+  document.getElementById("france").addEventListener("click", e => {
+    const b = e.target.closest("[data-sport]");
+    if (!b) return;
+    prefs.france ||= {};
+    prefs.france[b.dataset.sport] = !prefs.france[b.dataset.sport];
+    sauver(); afficherFrance();
   });
 
-  document.getElementById("ajouter").onclick = () => {
-    regles.push({ nom: "Nouvelle règle", sport: "foot", competitions: [], equipes: [], mode: "une" });
-    sauver(); afficherRegles(regles.length - 1);
-  };
+  const zone = document.getElementById("competitions");
+  zone.addEventListener("toggle", e => {
+    const d = e.target.closest("details");
+    if (d) d.open ? ouvertes.add(d.dataset.comp) : ouvertes.delete(d.dataset.comp);
+  }, true);
+  zone.addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    const comp = b.closest("details").dataset.comp;
+    if (b.dataset.equipe !== undefined) basculer(prefs, comp, b.dataset.equipe);
+    else if (b.hasAttribute("data-effacer")) prefs.competitions[comp] = { tous: [], chocs: [] };
+    sauver(); afficherCompetitions();
+  });
+
   document.getElementById("defaut").onclick = () => {
-    if (!confirm("Remplacer tes règles par les réglages par défaut ?")) return;
-    regles = structuredClone(REGLES_DEFAUT); sauver(); afficherRegles();
+    if (!confirm("Revenir aux réglages par défaut ?")) return;
+    prefs = structuredClone(PREFS_DEFAUT); sauver(); afficherReglages();
   };
   document.getElementById("exporter").onclick = async () => {
-    const txt = JSON.stringify(regles, null, 1);
-    try { await navigator.clipboard.writeText(txt); alert("Règles copiées dans le presse-papiers."); }
+    const txt = JSON.stringify(prefs);
+    try { await navigator.clipboard.writeText(txt); alert("Réglages copiés dans le presse-papiers."); }
     catch (e) { prompt("Copie ce texte :", txt); }
   };
   document.getElementById("importer").onclick = () => {
-    const txt = prompt("Colle ici des règles exportées :");
+    const txt = prompt("Colle ici des réglages exportés :");
     if (!txt) return;
     try {
-      const r = JSON.parse(txt);
-      if (!Array.isArray(r)) throw 0;
-      regles = r; sauver(); afficherRegles();
+      const p = JSON.parse(txt);
+      if (!p || !p.competitions) throw 0;
+      prefs = p; sauver(); afficherReglages();
     } catch (e) { alert("Texte non reconnu."); }
   };
 }
@@ -213,7 +180,7 @@ document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
   document.querySelectorAll("nav button").forEach(x => x.classList.toggle("actif", x === b));
   document.getElementById("vue-liste").hidden = b.dataset.vue !== "liste";
   document.getElementById("vue-reglages").hidden = b.dataset.vue !== "reglages";
-  if (b.dataset.vue === "reglages") afficherRegles();
+  if (b.dataset.vue === "reglages") afficherReglages();
 });
 document.getElementById("voir-tout").onchange = afficherListe;
 
@@ -230,8 +197,8 @@ async function charger() {
   } catch (e) {
     document.getElementById("maj").textContent = "Impossible de charger les matchs (hors ligne ?)";
   }
-  majDatalist();
   afficherListe();
+  if (!document.getElementById("vue-reglages").hidden) afficherReglages();
 }
 
 brancherReglages();

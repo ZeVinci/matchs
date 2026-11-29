@@ -2,9 +2,10 @@
 """Collecte les prochains matchs et écrit docs/matchs.json.
 
 Sources :
-  - football-data.org (si FOOTBALL_DATA_TOKEN est défini) : C1, Serie A, Euro, Coupe du monde
-  - API publique ESPN (sans clé) : C1, C3, Serie A, Coppa, Ligue des nations, amicaux,
-    qualifs Euro, Six Nations
+  - football-data.org (si FOOTBALL_DATA_TOKEN est défini) : C1, Serie A, Ligue 1, Liga,
+    Bundesliga, Premier League, Euro, Coupe du monde (matchs + équipes engagées)
+  - API publique ESPN (sans clé) : les mêmes championnats + C3, Coppa, Ligue des nations,
+    amicaux, qualifs Euro, Six Nations
   - data/manuel.json : matchs ajoutés à la main (basket, rugby...) + corrections de chaîne
 
 Le filtrage selon tes préférences se fait dans l'app : ici on garde tous les matchs
@@ -16,6 +17,7 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -30,7 +32,9 @@ JOURS = int(os.environ.get("JOURS", "120"))
 FIXTURES = os.environ.get("FIXTURES_DIR")
 
 # Compétitions football-data.org (plan gratuit) -> code interne
-FD_COMPETITIONS = {"CL": "C1", "SA": "SA", "EC": "EURO", "WC": "CDM"}
+FD_COMPETITIONS = {"CL": "C1", "SA": "SA", "FL1": "L1", "PD": "LIGA", "BL1": "BL1", "PL": "PL",
+                   "EC": "EURO", "WC": "CDM"}
+FD_PAUSE = 6.5  # offre gratuite : 10 requêtes par minute
 
 # Ligues ESPN -> (sport, code interne). Les identifiants rugby ESPN sont numériques.
 ESPN_LIGUES = {
@@ -38,6 +42,10 @@ ESPN_LIGUES = {
     ("soccer", "uefa.europa"): ("foot", "C3"),
     ("soccer", "ita.1"): ("foot", "SA"),
     ("soccer", "ita.coppa_italia"): ("foot", "COPPA"),
+    ("soccer", "fra.1"): ("foot", "L1"),
+    ("soccer", "esp.1"): ("foot", "LIGA"),
+    ("soccer", "ger.1"): ("foot", "BL1"),
+    ("soccer", "eng.1"): ("foot", "PL"),
     ("soccer", "uefa.nations"): ("foot", "LDN"),
     ("soccer", "uefa.euroq"): ("foot", "QEURO"),
     ("soccer", "fifa.friendly"): ("foot", "AMICAL"),
@@ -86,8 +94,12 @@ def equipe(sport, brut):
     if brut in PAYS_FR:
         return PAYS_FR[brut]
     # « Genoa CFC » -> « Genoa », « Club Brugge KV » -> « Club Brugge »
-    propre = re.sub(r"\s+(FC|CF|CFC|KV|SC|AFC|\d{4})$", "", brut.strip())
-    return re.sub(r"^(FC|AC|SSC|SS|AS|US)\s+", "", propre) or brut
+    propre, avant = brut.strip(), None
+    while propre != avant:  # « Bologna FC 1909 » -> « Bologna »
+        avant = propre
+        propre = re.sub(r"\s+(FC|CF|CFC|KV|SC|AFC|\d{4})$", "", propre)
+        propre = re.sub(r"^(FC|AC|ACF|SSC|SS|AS|US|SV|VfB|VfL|TSG|RC|1\.)\s+", "", propre)
+    return propre or brut
 
 
 def get_json(url, headers=None, cle_fixture=None):
@@ -99,8 +111,19 @@ def get_json(url, headers=None, cle_fixture=None):
         return json.loads(r.read().decode())
 
 
+EQUIPES_COMP = {}  # code compétition -> {clé normalisée: nom affiché}
+
+
+def noter_equipe(comp, brut):
+    if brut and DIFF.get(comp, {}).get("clubs"):
+        nom = equipe("foot", brut)
+        EQUIPES_COMP.setdefault(comp, {}).setdefault(norm_cle(nom), nom)
+
+
 def faire_match(sport, comp, date_utc, dom, ext, source, heure_inconnue=False, note=""):
     d = DIFF.get(comp, {})
+    noter_equipe(comp, dom)
+    noter_equipe(comp, ext)
     return {
         "sport": sport,
         "competition": comp,
@@ -120,17 +143,33 @@ def parse_iso(s):
 
 # ---------- Sources ----------
 
+def fd_get(url, token, cle_fixture):
+    """Appel football-data.org en respectant le quota gratuit (10 requêtes/min)."""
+    if FIXTURES:
+        return get_json(url, cle_fixture=cle_fixture)
+    for essai in range(2):
+        time.sleep(FD_PAUSE)
+        try:
+            return get_json(url, {"X-Auth-Token": token})
+        except Exception as e:
+            if getattr(e, "code", None) == 429 and essai == 0:
+                log("football-data : quota atteint, pause d'une minute")
+                time.sleep(61)
+                continue
+            raise
+
+
 def source_football_data(debut, fin):
     token = os.environ.get("FOOTBALL_DATA_TOKEN")
     if not token and not FIXTURES:
         return [], "ignorée (pas de FOOTBALL_DATA_TOKEN)"
     out, erreurs = [], []
     for code, comp in FD_COMPETITIONS.items():
+        base = f"https://api.football-data.org/v4/competitions/{code}"
         # Pas de dateFrom/dateTo : l'offre gratuite plafonne la période demandée.
         # On prend tous les matchs à venir de la saison et on filtre ensuite.
-        url = f"https://api.football-data.org/v4/competitions/{code}/matches?status=SCHEDULED,TIMED"
         try:
-            data = get_json(url, {"X-Auth-Token": token or ""}, f"fd_{code}")
+            data = fd_get(f"{base}/matches?status=SCHEDULED,TIMED", token, f"fd_{code}")
         except Exception as e:  # compétition hors abonnement, quota, token invalide...
             erreurs.append(f"{code} {erreur_http(e)}")
             log(f"football-data {code}: {erreur_http(e)}")
@@ -144,7 +183,30 @@ def source_football_data(debut, fin):
             if not dom or not ext:  # tour à élimination pas encore tiré
                 continue
             out.append(faire_match("foot", comp, parse_iso(m["utcDate"]), dom, ext, "football-data"))
+        # Équipes engagées cette saison (pour les listes des Réglages)
+        if DIFF.get(comp, {}).get("clubs"):
+            try:
+                eq = fd_get(f"{base}/teams", token, f"fd_teams_{code}")
+                for t in (eq or {}).get("teams", []):
+                    noter_equipe(comp, t.get("name"))
+            except Exception as e:
+                log(f"football-data équipes {code}: {erreur_http(e)}")
     return out, f"{len(out)} matchs" + resumer_erreurs(erreurs)
+
+
+def equipes_espn():
+    """Équipes de chaque championnat selon ESPN (complète football-data, ou le remplace sans token)."""
+    for (sport_espn, ligue), (sport, comp) in ESPN_LIGUES.items():
+        if not DIFF.get(comp, {}).get("clubs"):
+            continue
+        url = f"https://site.api.espn.com/apis/site/v2/sports/{sport_espn}/{ligue}/teams?limit=100"
+        try:
+            data = get_json(url, cle_fixture=f"espn_teams_{ligue}") or {}
+            for lg in (data.get("sports") or [{}])[0].get("leagues", []):
+                for t in lg.get("teams", []):
+                    noter_equipe(comp, (t.get("team") or {}).get("displayName"))
+        except Exception as e:
+            log(f"ESPN équipes {ligue}: {erreur_http(e)}")
 
 
 def erreur_http(e):
@@ -253,6 +315,7 @@ def main():
     statuts["manuel"] = f"{len(manuels)} matchs"
     fd, statuts["football-data"] = source_football_data(debut, fin)
     espn, statuts["espn"] = source_espn(debut, fin)
+    equipes_espn()
     tous = manuels + fd + espn
 
     vus, matchs = set(), []
@@ -281,8 +344,10 @@ def main():
     resultat = {
         "genere": maintenant.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "sources": statuts,
-        "competitions": {k: {"nom": v["nom"], "sport": v["sport"]} for k, v in DIFF.items()},
-        "equipes": {s: sorted(t.keys()) for s, t in EQUIPES.items() if not s.startswith("_")},
+        "competitions": {
+            k: {"nom": v["nom"], "sport": v["sport"], "clubs": bool(v.get("clubs")),
+                "equipes": sorted(EQUIPES_COMP.get(k, {}).values(), key=norm)}
+            for k, v in DIFF.items()},
         "matchs": matchs,
     }
     SORTIE.parent.mkdir(parents=True, exist_ok=True)

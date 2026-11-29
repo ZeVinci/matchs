@@ -28,10 +28,16 @@
   </section>
 
   <section id="vue-reglages" hidden>
-    <p class="aide">Un match est affiché s'il correspond à au moins une règle. Aucune compétition cochée = toutes les compétitions.</p>
-    <div id="regles"></div>
+    <h2>Équipe de France</h2>
+    <div id="france" class="puces"></div>
+
+    <h2>Clubs</h2>
+    <p class="aide">Touche une équipe pour changer son état :<br>
+      <span class="puce tous">★ tous ses matchs</span> → <span class="puce chocs">⚔ chocs</span> → rien.<br>
+      Un « choc » est un match entre deux équipes marquées ⚔ dans la même compétition.</p>
+    <div id="competitions"></div>
+
     <div class="actions">
-      <button id="ajouter">+ Nouvelle règle</button>
       <button id="exporter" class="secondaire">Exporter</button>
       <button id="importer" class="secondaire">Importer</button>
       <button id="defaut" class="danger">Réglages par défaut</button>
@@ -39,7 +45,6 @@
   </section>
 </main>
 
-<datalist id="equipes-connues"></datalist>
 <script src="filtre.js"></script>
 <script src="app.js"></script>
 </body>

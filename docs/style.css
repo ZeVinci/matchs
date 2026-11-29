@@ -1,0 +1,60 @@
+:root {
+  --fond: #10141c; --carte: #1a202b; --carte2: #222a37; --texte: #eef1f6; --doux: #8d97a8;
+  --accent: #4fd18b; --ligne: #2a3341; --danger: #ef6b6b;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--texte); padding-bottom: env(safe-area-inset-bottom); }
+header { position: sticky; top: 0; z-index: 2; background: var(--fond); padding: calc(12px + env(safe-area-inset-top)) 16px 8px;
+  display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--ligne); }
+h1 { font-size: 20px; margin: 0; letter-spacing: -.3px; }
+nav { display: flex; gap: 4px; background: var(--carte); border-radius: 10px; padding: 3px; }
+nav button { background: none; border: 0; color: var(--doux); padding: 6px 12px; border-radius: 8px; font: inherit; font-size: 14px; }
+nav button.actif { background: var(--carte2); color: var(--texte); }
+main { max-width: 640px; margin: 0 auto; padding: 12px 14px 40px; }
+
+#prochain .bloc { background: linear-gradient(135deg, #1d3b2e, #1a202b 70%); border: 1px solid #2c5a45; border-radius: 16px; padding: 14px 16px; margin-bottom: 14px; }
+#prochain .etiquette { color: var(--accent); font-size: 12px; text-transform: uppercase; letter-spacing: .8px; font-weight: 600; }
+#prochain .affiche { font-size: 21px; font-weight: 650; margin: 6px 0 4px; }
+#prochain .quand { color: var(--doux); font-size: 14px; }
+
+.jour { color: var(--doux); font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .6px; margin: 18px 4px 8px; }
+.match { display: grid; grid-template-columns: 52px 1fr auto; gap: 12px; align-items: center;
+  background: var(--carte); border-radius: 12px; padding: 11px 12px; margin-bottom: 6px; }
+.match.autre { opacity: .45; }
+.heure { font-variant-numeric: tabular-nums; font-weight: 650; font-size: 16px; }
+.heure small { display: block; font-weight: 400; color: var(--doux); font-size: 11px; }
+.equipes { font-weight: 560; font-size: 15px; }
+.meta { color: var(--doux); font-size: 12px; margin-top: 2px; }
+.meta .regle { color: var(--accent); }
+.chaine { font-size: 12px; font-weight: 700; padding: 5px 8px; border-radius: 7px; white-space: nowrap; background: var(--carte2); text-align: center; }
+.chaine small { display: block; font-weight: 400; font-size: 10px; opacity: .8; max-width: 92px; white-space: normal; }
+.c-canal { background: #000; color: #fff; border: 1px solid #444; }
+.c-dazn { background: #f7ff1a; color: #0c161c; }
+.c-tf1 { background: #1d4fd8; color: #fff; }
+.c-bein { background: #5b2a86; color: #fff; }
+.c-france { background: #e1000f; color: #fff; }
+.vide { color: var(--doux); text-align: center; padding: 40px 10px; }
+.discret { display: block; color: var(--doux); font-size: 12px; margin-top: 18px; }
+.aide { color: var(--doux); font-size: 13px; }
+
+details.regle-edit { background: var(--carte); border-radius: 12px; margin-bottom: 8px; border: 1px solid var(--ligne); }
+details.regle-edit summary { padding: 12px 14px; cursor: pointer; display: flex; gap: 10px; align-items: center; list-style: none; }
+details.regle-edit summary::-webkit-details-marker { display: none; }
+summary .titre { flex: 1; font-weight: 560; }
+summary .resume { color: var(--doux); font-size: 12px; display: block; font-weight: 400; margin-top: 2px; }
+.corps { padding: 0 14px 14px; display: grid; gap: 12px; }
+.corps label.champ { display: grid; gap: 4px; font-size: 12px; color: var(--doux); }
+input[type=text], select { background: var(--carte2); color: var(--texte); border: 1px solid var(--ligne); border-radius: 8px; padding: 9px 10px; font: inherit; font-size: 15px; width: 100%; }
+.puces { display: flex; flex-wrap: wrap; gap: 6px; }
+.puce { background: var(--carte2); border: 1px solid var(--ligne); color: var(--texte); border-radius: 999px; padding: 5px 10px; font-size: 13px; font: inherit; font-size: 13px; }
+.puce.on { background: #1d3b2e; border-color: var(--accent); color: var(--accent); }
+.puce .x { margin-left: 6px; color: var(--doux); }
+.ajout { display: flex; gap: 6px; }
+.ajout input { flex: 1; }
+button { font: inherit; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.actions button, .ajout button, .corps .suppr { background: var(--accent); color: #062014; border: 0; border-radius: 9px; padding: 9px 14px; font-weight: 600; }
+.actions .secondaire { background: var(--carte2); color: var(--texte); }
+.actions .danger, .corps .suppr { background: none; color: var(--danger); border: 1px solid var(--danger); }
+.interrupteur { width: 20px; height: 20px; accent-color: var(--accent); }

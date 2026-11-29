@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10141c">
+<title>Mes matchs</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Mes matchs</h1>
+  <nav>
+    <button data-vue="liste" class="actif">À venir</button>
+    <button data-vue="reglages">Réglages</button>
+  </nav>
+</header>
+
+<main>
+  <section id="vue-liste">
+    <div id="prochain"></div>
+    <div id="liste"></div>
+    <label class="discret"><input type="checkbox" id="voir-tout"> Afficher aussi les matchs non retenus</label>
+    <p id="maj" class="discret"></p>
+  </section>
+
+  <section id="vue-reglages" hidden>
+    <p class="aide">Un match est affiché s'il correspond à au moins une règle. Aucune compétition cochée = toutes les compétitions.</p>
+    <div id="regles"></div>
+    <div class="actions">
+      <button id="ajouter">+ Nouvelle règle</button>
+      <button id="exporter" class="secondaire">Exporter</button>
+      <button id="importer" class="secondaire">Importer</button>
+      <button id="defaut" class="danger">Réglages par défaut</button>
+    </div>
+  </section>
+</main>
+
+<datalist id="equipes-connues"></datalist>
+<script src="filtre.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

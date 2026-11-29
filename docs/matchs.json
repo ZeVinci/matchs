@@ -1,0 +1,187 @@
+{
+ "genere": "2026-11-29T12:08:45Z",
+ "sources": {
+  "manuel": "ok (8)",
+  "football-data": "ignorée (pas de FOOTBALL_DATA_TOKEN)",
+  "espn": "ok (0), échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, uefa.nations, uefa.euroq, fifa.friendly, 180659"
+ },
+ "competitions": {
+  "C1": {
+   "nom": "Ligue des champions",
+   "sport": "foot"
+  },
+  "C3": {
+   "nom": "Ligue Europa",
+   "sport": "foot"
+  },
+  "SA": {
+   "nom": "Serie A",
+   "sport": "foot"
+  },
+  "COPPA": {
+   "nom": "Coupe d'Italie",
+   "sport": "foot"
+  },
+  "LDN": {
+   "nom": "Ligue des nations",
+   "sport": "foot"
+  },
+  "QEURO": {
+   "nom": "Qualifs Euro",
+   "sport": "foot"
+  },
+  "AMICAL": {
+   "nom": "Match amical",
+   "sport": "foot"
+  },
+  "CDM": {
+   "nom": "Coupe du monde",
+   "sport": "foot"
+  },
+  "EURO": {
+   "nom": "Euro",
+   "sport": "foot"
+  },
+  "6N": {
+   "nom": "Tournoi des Six Nations",
+   "sport": "rugby"
+  },
+  "TEST": {
+   "nom": "Test-match",
+   "sport": "rugby"
+  },
+  "FIBA": {
+   "nom": "Qualifs Coupe du monde FIBA",
+   "sport": "basket"
+  }
+ },
+ "equipes": {
+  "foot": [
+   "Arsenal",
+   "Atalanta",
+   "Atlético",
+   "Barcelone",
+   "Bayern",
+   "Chelsea",
+   "Côme",
+   "Dortmund",
+   "France",
+   "Inter",
+   "Italie",
+   "Juventus",
+   "Lazio",
+   "Liverpool",
+   "Manchester City",
+   "Marseille",
+   "Milan",
+   "Naples",
+   "PSG",
+   "Real Madrid",
+   "Roma"
+  ],
+  "rugby": [
+   "France"
+  ],
+  "basket": [
+   "France"
+  ]
+ },
+ "matchs": [
+  {
+   "sport": "basket",
+   "competition": "FIBA",
+   "date": "2026-11-29T23:00:00Z",
+   "heure_inconnue": true,
+   "domicile": "France",
+   "exterieur": "Suède",
+   "diffuseur": "beIN Sports",
+   "note": "parfois TF1 en clair",
+   "source": "manuel",
+   "id": "basket-2026-11-30-france-suede"
+  },
+  {
+   "sport": "rugby",
+   "competition": "6N",
+   "date": "2027-02-06T16:40:00Z",
+   "heure_inconnue": false,
+   "domicile": "France",
+   "exterieur": "Pays de Galles",
+   "diffuseur": "France 2",
+   "note": "ou TF1 selon le match",
+   "source": "manuel",
+   "id": "rugby-2027-02-06-france-pays_de_galles"
+  },
+  {
+   "sport": "rugby",
+   "competition": "6N",
+   "date": "2027-02-14T15:10:00Z",
+   "heure_inconnue": false,
+   "domicile": "Angleterre",
+   "exterieur": "France",
+   "diffuseur": "France 2",
+   "note": "ou TF1 selon le match",
+   "source": "manuel",
+   "id": "rugby-2027-02-14-angleterre-france"
+  },
+  {
+   "sport": "rugby",
+   "competition": "6N",
+   "date": "2027-02-21T15:10:00Z",
+   "heure_inconnue": false,
+   "domicile": "France",
+   "exterieur": "Écosse",
+   "diffuseur": "France 2",
+   "note": "ou TF1 selon le match",
+   "source": "manuel",
+   "id": "rugby-2027-02-21-france-ecosse"
+  },
+  {
+   "sport": "basket",
+   "competition": "FIBA",
+   "date": "2027-02-24T23:00:00Z",
+   "heure_inconnue": true,
+   "domicile": "Slovénie",
+   "exterieur": "France",
+   "diffuseur": "beIN Sports",
+   "note": "parfois TF1 en clair",
+   "source": "manuel",
+   "id": "basket-2027-02-25-slovenie-france"
+  },
+  {
+   "sport": "basket",
+   "competition": "FIBA",
+   "date": "2027-02-27T23:00:00Z",
+   "heure_inconnue": true,
+   "domicile": "France",
+   "exterieur": "Estonie",
+   "diffuseur": "beIN Sports",
+   "note": "parfois TF1 en clair",
+   "source": "manuel",
+   "id": "basket-2027-02-28-france-estonie"
+  },
+  {
+   "sport": "rugby",
+   "competition": "6N",
+   "date": "2027-03-06T14:10:00Z",
+   "heure_inconnue": false,
+   "domicile": "Italie",
+   "exterieur": "France",
+   "diffuseur": "France 2",
+   "note": "date à confirmer",
+   "source": "manuel",
+   "id": "rugby-2027-03-06-italie-france"
+  },
+  {
+   "sport": "rugby",
+   "competition": "6N",
+   "date": "2027-03-13T20:10:00Z",
+   "heure_inconnue": false,
+   "domicile": "Irlande",
+   "exterieur": "France",
+   "diffuseur": "France 2",
+   "note": "ou TF1 selon le match",
+   "source": "manuel",
+   "id": "rugby-2027-03-13-irlande-france"
+  }
+ ]
+}

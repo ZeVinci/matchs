@@ -1,0 +1,16 @@
+{
+  "_info": "Matchs ajoutés à la main (sports mal couverts par les API) et corrections de chaîne. Heure locale de Paris, format AAAA-MM-JJTHH:MM. Laisse l'heure à 00:00 et mets heure_inconnue: true si elle n'est pas encore connue. Une correction (sans sport) s'applique au match des mêmes équipes le même jour.",
+  "matchs": [
+    {"sport": "basket", "competition": "FIBA", "date": "2026-11-30T00:00", "heure_inconnue": true, "domicile": "France", "exterieur": "Suède"},
+    {"sport": "basket", "competition": "FIBA", "date": "2027-02-25T00:00", "heure_inconnue": true, "domicile": "Slovénie", "exterieur": "France"},
+    {"sport": "basket", "competition": "FIBA", "date": "2027-02-28T00:00", "heure_inconnue": true, "domicile": "France", "exterieur": "Estonie"},
+
+    {"sport": "rugby", "competition": "6N", "date": "2027-02-06T17:40", "domicile": "France", "exterieur": "Pays de Galles"},
+    {"sport": "rugby", "competition": "6N", "date": "2027-02-14T16:10", "domicile": "Angleterre", "exterieur": "France"},
+    {"sport": "rugby", "competition": "6N", "date": "2027-02-21T16:10", "domicile": "France", "exterieur": "Écosse"},
+    {"sport": "rugby", "competition": "6N", "date": "2027-03-06T15:10", "domicile": "Italie", "exterieur": "France", "note": "date à confirmer"},
+    {"sport": "rugby", "competition": "6N", "date": "2027-03-13T21:10", "domicile": "Irlande", "exterieur": "France"}
+  ],
+  "_exemple_correction": {"date": "2026-12-09", "domicile": "PSG", "exterieur": "Bayern", "diffuseur": "Canal+ Foot", "note": "chaîne annoncée"},
+  "corrections": []
+}

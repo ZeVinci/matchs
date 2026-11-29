@@ -1,4 +1,4 @@
-const CACHE = "mes-matchs-v2";
+const CACHE = "mes-matchs-v4";
 const COQUILLE = ["./", "index.html", "style.css", "filtre.js", "app.js", "manifest.webmanifest", "icon.svg", "icon-192.png"];
 
 self.addEventListener("install", e => {

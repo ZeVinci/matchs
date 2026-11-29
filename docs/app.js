@@ -132,6 +132,13 @@ function afficherCompetitions() {
 
 function afficherReglages() { afficherFrance(); afficherCompetitions(); }
 
+const urlIcs = new URL("mes-matchs.ics", location.href).href;
+document.getElementById("url-ics").value = urlIcs;
+document.getElementById("copier-ics").onclick = async () => {
+  try { await navigator.clipboard.writeText(urlIcs); alert("Adresse copiée."); }
+  catch (e) { prompt("Copie cette adresse :", urlIcs); }
+};
+
 function brancherReglages() {
   document.getElementById("france").addEventListener("click", e => {
     const b = e.target.closest("[data-sport]");

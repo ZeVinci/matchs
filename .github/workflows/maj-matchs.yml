@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["data/**", "scripts/**"]
+    paths: ["data/**", "scripts/**", "docs/filtre.js"]
 
 permissions:
   contents: write
@@ -27,16 +27,18 @@ jobs:
         env:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
         run: python scripts/fetch.py
+      - name: Calendrier (.ics)
+        run: node scripts/ics.js
       - name: Publication
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # On ne commite que si les matchs ont changé (hors horodatage)
-          if git ls-files --error-unmatch docs/matchs.json >/dev/null 2>&1 \
-             && git diff --quiet -I '"genere"' -- docs/matchs.json; then
-            echo "Rien de neuf"; git checkout -- docs/matchs.json; exit 0
+          if git ls-files --error-unmatch docs/matchs.json docs/mes-matchs.ics >/dev/null 2>&1 \
+             && git diff --quiet -I '"genere"' -- docs/matchs.json docs/mes-matchs.ics; then
+            echo "Rien de neuf"; git checkout -- docs/matchs.json docs/mes-matchs.ics; exit 0
           fi
-          git add docs/matchs.json
+          git add docs/matchs.json docs/mes-matchs.ics
           git commit -m "Mise à jour des matchs"
           git push
       - name: Vérification

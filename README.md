@@ -42,3 +42,12 @@ python -m http.server -d docs 8000
 
 - Chaîne exacte (Canal+ Foot / Canal+ Sport 360…) en lisant un programme TV quelques jours avant.
 - Écran de verrouillage : `matchs.json` est public, un widget Android (ou l'app Trajets) peut le lire.
+
+## Agenda Outlook
+
+À chaque collecte, l'Action génère aussi `docs/mes-matchs.ics`, filtré avec les réglages de `data/prefs.json`
+(colle dans ce fichier le texte obtenu avec *Exporter* dans l'app ; sans lui, ce sont les réglages par défaut).
+
+Outlook (web ou nouvelle appli) : *Calendrier → Ajouter un calendrier → S'abonner à partir du web*,
+puis colle `https://<ton-pseudo>.github.io/<dépôt>/mes-matchs.ics` (bouton *Copier* dans les Réglages).
+Outlook rafraîchit les calendriers abonnés lui-même, avec quelques heures de décalage.

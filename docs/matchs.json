@@ -1,8 +1,8 @@
 {
- "genere": "2026-11-29T15:32:28Z",
+ "genere": "2026-11-29T23:09:50Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "820 matchs",
+  "football-data": "809 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -352,126 +352,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-11-29T14:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Sassuolo Calcio",
-   "exterieur": "Naples",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-11-29-sassuolo_calcio-naples"
-  },
-  {
-   "sport": "foot",
-   "competition": "L1",
-   "date": "2026-11-29T16:15:00Z",
-   "heure_inconnue": false,
-   "domicile": "Toulouse",
-   "exterieur": "Rennes",
-   "diffuseur": "Ligue 1+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-11-29-toulouse-rennes"
-  },
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2026-11-29T16:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "1899 Hoffenheim",
-   "exterieur": "Augsburg",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-11-29-1899_hoffenheim-augsburg"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-11-29T16:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Arsenal",
-   "exterieur": "Manchester City",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-11-29-arsenal-manchester_city"
-  },
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-11-29T17:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Roma",
-   "exterieur": "Monza",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-11-29-roma-monza"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-11-29T17:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Celta de Vigo",
-   "exterieur": "Villarreal",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-11-29-celta_de_vigo-villarreal"
-  },
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2026-11-29T18:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Dortmund",
-   "exterieur": "Leverkusen",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-11-29-dortmund-leverkusen"
-  },
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-11-29T19:45:00Z",
-   "heure_inconnue": false,
-   "domicile": "Côme",
-   "exterieur": "Juventus",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-11-29-come-juventus"
-  },
-  {
-   "sport": "foot",
-   "competition": "L1",
-   "date": "2026-11-29T19:45:00Z",
-   "heure_inconnue": false,
-   "domicile": "Lyon",
-   "exterieur": "Monaco",
-   "diffuseur": "Ligue 1+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-11-29-lyon-monaco"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-11-29T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Real Sociedad de Fútbol",
-   "exterieur": "Sevilla",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-11-29-real_sociedad_de_futbol-sevilla"
-  },
   {
    "sport": "basket",
    "competition": "FIBA",

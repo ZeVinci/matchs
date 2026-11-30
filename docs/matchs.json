@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-29T23:09:50Z",
+ "genere": "2026-11-30T16:58:19Z",
  "sources": {
   "manuel": "8 matchs",
   "football-data": "809 matchs",
@@ -1974,6 +1974,18 @@
   },
   {
    "sport": "foot",
+   "competition": "LIGA",
+   "date": "2026-12-19T13:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Sevilla",
+   "exterieur": "Real Racing Club de Santander",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2026-12-19-sevilla-real_racing_club_de_santander"
+  },
+  {
+   "sport": "foot",
    "competition": "SA",
    "date": "2026-12-19T14:00:00Z",
    "heure_inconnue": false,
@@ -2070,6 +2082,18 @@
   },
   {
    "sport": "foot",
+   "competition": "LIGA",
+   "date": "2026-12-19T15:15:00Z",
+   "heure_inconnue": false,
+   "domicile": "Valencia",
+   "exterieur": "RCD Espanyol de Barcelona",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2026-12-19-valencia-rcd_espanyol_de_barcelona"
+  },
+  {
+   "sport": "foot",
    "competition": "SA",
    "date": "2026-12-19T17:00:00Z",
    "heure_inconnue": false,
@@ -2079,6 +2103,18 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2026-12-19-milan-come"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2026-12-19T17:30:00Z",
+   "heure_inconnue": false,
+   "domicile": "CA Osasuna",
+   "exterieur": "Villarreal",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2026-12-19-ca_osasuna-villarreal"
   },
   {
    "sport": "foot",
@@ -2119,14 +2155,14 @@
   {
    "sport": "foot",
    "competition": "LIGA",
-   "date": "2026-12-20T00:00:00Z",
+   "date": "2026-12-19T20:00:00Z",
    "heure_inconnue": false,
-   "domicile": "Athletic Club",
-   "exterieur": "Real Betis Balompié",
+   "domicile": "Barcelone",
+   "exterieur": "Real Sociedad de Fútbol",
    "diffuseur": "DAZN",
    "note": "ou Disney+",
    "source": "football-data",
-   "id": "foot-2026-12-20-athletic_club-real_betis_balompie"
+   "id": "foot-2026-12-19-barcelone-real_sociedad_de_futbol"
   },
   {
    "sport": "foot",
@@ -2142,102 +2178,6 @@
   },
   {
    "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Deportivo Alavés",
-   "exterieur": "Elche",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-deportivo_alaves-elche"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Valencia",
-   "exterieur": "RCD Espanyol de Barcelona",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-valencia-rcd_espanyol_de_barcelona"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "CA Osasuna",
-   "exterieur": "Villarreal",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-ca_osasuna-villarreal"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Barcelone",
-   "exterieur": "Real Sociedad de Fútbol",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-barcelone-real_sociedad_de_futbol"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Celta de Vigo",
-   "exterieur": "Atlético",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-celta_de_vigo-atletico"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Rayo Vallecano de Madrid",
-   "exterieur": "Málaga",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-rayo_vallecano_de_madrid-malaga"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Deportivo La Coruña",
-   "exterieur": "Real Madrid",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-deportivo_la_coruna-real_madrid"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Sevilla",
-   "exterieur": "Real Racing Club de Santander",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-sevilla-real_racing_club_de_santander"
-  },
-  {
-   "sport": "foot",
    "competition": "SA",
    "date": "2026-12-20T11:30:00Z",
    "heure_inconnue": false,
@@ -2247,6 +2187,18 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2026-12-20-fiorentina-bologne"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2026-12-20T13:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Rayo Vallecano de Madrid",
+   "exterieur": "Málaga",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2026-12-20-rayo_vallecano_de_madrid-malaga"
   },
   {
    "sport": "foot",
@@ -2322,6 +2274,18 @@
   },
   {
    "sport": "foot",
+   "competition": "LIGA",
+   "date": "2026-12-20T15:15:00Z",
+   "heure_inconnue": false,
+   "domicile": "Celta de Vigo",
+   "exterieur": "Atlético",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2026-12-20-celta_de_vigo-atletico"
+  },
+  {
+   "sport": "foot",
    "competition": "BL1",
    "date": "2026-12-20T16:30:00Z",
    "heure_inconnue": false,
@@ -2358,6 +2322,18 @@
   },
   {
    "sport": "foot",
+   "competition": "LIGA",
+   "date": "2026-12-20T17:30:00Z",
+   "heure_inconnue": false,
+   "domicile": "Deportivo Alavés",
+   "exterieur": "Elche",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2026-12-20-deportivo_alaves-elche"
+  },
+  {
+   "sport": "foot",
    "competition": "BL1",
    "date": "2026-12-20T18:30:00Z",
    "heure_inconnue": false,
@@ -2379,6 +2355,30 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2026-12-20-atalanta-naples"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2026-12-20T20:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Deportivo La Coruña",
+   "exterieur": "Real Madrid",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2026-12-20-deportivo_la_coruna-real_madrid"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2026-12-21T20:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Athletic Club",
+   "exterieur": "Real Betis Balompié",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2026-12-21-athletic_club-real_betis_balompie"
   },
   {
    "sport": "foot",

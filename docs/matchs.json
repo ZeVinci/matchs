@@ -1,8 +1,8 @@
 {
- "genere": "2026-11-30T16:58:19Z",
+ "genere": "2026-11-30T20:57:38Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "809 matchs",
+  "football-data": "806 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -363,42 +363,6 @@
    "note": "parfois TF1 en clair",
    "source": "manuel",
    "id": "basket-2026-11-30-france-suede"
-  },
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-11-30T17:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Lecce",
-   "exterieur": "Atalanta",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-11-30-lecce-atalanta"
-  },
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-11-30T19:45:00Z",
-   "heure_inconnue": false,
-   "domicile": "Cagliari Calcio",
-   "exterieur": "Milan",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-11-30-cagliari_calcio-milan"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-11-30T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "RCD Espanyol de Barcelona",
-   "exterieur": "Getafe",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-11-30-rcd_espanyol_de_barcelona-getafe"
   },
   {
    "sport": "foot",

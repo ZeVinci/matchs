@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-30T20:57:38Z",
+ "genere": "2026-12-01T07:44:56Z",
  "sources": {
   "manuel": "8 matchs",
   "football-data": "806 matchs",
@@ -352,18 +352,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "basket",
-   "competition": "FIBA",
-   "date": "2026-11-29T23:00:00Z",
-   "heure_inconnue": true,
-   "domicile": "France",
-   "exterieur": "Suède",
-   "diffuseur": "beIN Sports",
-   "note": "parfois TF1 en clair",
-   "source": "manuel",
-   "id": "basket-2026-11-30-france-suede"
-  },
   {
    "sport": "foot",
    "competition": "PL",

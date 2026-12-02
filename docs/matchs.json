@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-01T07:44:56Z",
+ "genere": "2026-12-02T09:03:04Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "806 matchs",
+  "football-data": "805 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -352,18 +352,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-01T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Coventry City",
-   "exterieur": "Ipswich Town",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-01-coventry_city-ipswich_town"
-  },
   {
    "sport": "foot",
    "competition": "LIGA",

@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-02T09:03:04Z",
+ "genere": "2026-12-03T13:29:06Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "805 matchs",
+  "football-data": "795 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -352,126 +352,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-02T18:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Real Sociedad de Fútbol",
-   "exterieur": "Real Madrid",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-02-real_sociedad_de_futbol-real_madrid"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-02T19:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Liverpool",
-   "exterieur": "Sunderland",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-02-liverpool-sunderland"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-02T19:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Hull City",
-   "exterieur": "Nottingham Forest",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-02-hull_city-nottingham_forest"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-02T19:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Chelsea",
-   "exterieur": "Crystal Palace",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-02-chelsea-crystal_palace"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-02T19:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Manchester City",
-   "exterieur": "Leeds United",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-02-manchester_city-leeds_united"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-02T20:15:00Z",
-   "heure_inconnue": false,
-   "domicile": "Aston Villa",
-   "exterieur": "Everton",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-02-aston_villa-everton"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-02T20:15:00Z",
-   "heure_inconnue": false,
-   "domicile": "Brentford",
-   "exterieur": "Arsenal",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-02-brentford-arsenal"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-02T20:15:00Z",
-   "heure_inconnue": false,
-   "domicile": "Newcastle",
-   "exterieur": "Manchester United",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-02-newcastle-manchester_united"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-02T20:15:00Z",
-   "heure_inconnue": false,
-   "domicile": "AFC Bournemouth",
-   "exterieur": "Brighton & Hove Albion",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-02-afc_bournemouth-brighton_hove_albion"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-02T20:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Barcelone",
-   "exterieur": "Atlético",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-02-barcelone-atletico"
-  },
   {
    "sport": "foot",
    "competition": "PL",

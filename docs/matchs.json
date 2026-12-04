@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-04T09:10:54Z",
+ "genere": "2026-12-04T19:43:41Z",
  "sources": {
   "manuel": "8 matchs",
   "football-data": "812 matchs",
@@ -1974,18 +1974,6 @@
   },
   {
    "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Getafe",
-   "exterieur": "Levante UD",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-getafe-levante_ud"
-  },
-  {
-   "sport": "foot",
    "competition": "SA",
    "date": "2026-12-20T11:30:00Z",
    "heure_inconnue": false,
@@ -2127,6 +2115,18 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2026-12-20-genoa-udinese_calcio"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2026-12-20T17:30:00Z",
+   "heure_inconnue": false,
+   "domicile": "Getafe",
+   "exterieur": "Levante UD",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2026-12-20-getafe-levante_ud"
   },
   {
    "sport": "foot",

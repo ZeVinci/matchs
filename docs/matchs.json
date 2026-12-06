@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-05T23:15:41Z",
+ "genere": "2026-12-06T14:26:48Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "809 matchs",
+  "football-data": "807 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -366,18 +366,6 @@
   },
   {
    "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-06T13:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "CA Osasuna",
-   "exterieur": "Elche",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-06-ca_osasuna-elche"
-  },
-  {
-   "sport": "foot",
    "competition": "SA",
    "date": "2026-12-06T14:00:00Z",
    "heure_inconnue": false,
@@ -399,30 +387,6 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2026-12-06-es_troyes_ac-lyon"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-06T14:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Newcastle",
-   "exterieur": "Sunderland",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-06-newcastle-sunderland"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-06T14:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Everton",
-   "exterieur": "Fulham",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-06-everton-fulham"
   },
   {
    "sport": "foot",
@@ -2130,6 +2094,18 @@
   },
   {
    "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-01-02T13:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Rayo Vallecano de Madrid",
+   "exterieur": "Atlético",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-01-02-rayo_vallecano_de_madrid-atletico"
+  },
+  {
+   "sport": "foot",
    "competition": "SA",
    "date": "2027-01-02T14:00:00Z",
    "heure_inconnue": false,
@@ -2214,6 +2190,18 @@
   },
   {
    "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-01-02T15:15:00Z",
+   "heure_inconnue": false,
+   "domicile": "Levante UD",
+   "exterieur": "Valencia",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-01-02-levante_ud-valencia"
+  },
+  {
+   "sport": "foot",
    "competition": "L1",
    "date": "2027-01-02T16:00:00Z",
    "heure_inconnue": false,
@@ -2235,6 +2223,18 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2027-01-02-roma-frosinone_calcio"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-01-02T17:30:00Z",
+   "heure_inconnue": false,
+   "domicile": "Real Sociedad de Fútbol",
+   "exterieur": "CA Osasuna",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-01-02-real_sociedad_de_futbol-ca_osasuna"
   },
   {
    "sport": "foot",
@@ -2311,122 +2311,14 @@
   {
    "sport": "foot",
    "competition": "LIGA",
-   "date": "2027-01-03T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Real Madrid",
-   "exterieur": "Getafe",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2027-01-03-real_madrid-getafe"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2027-01-03T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Real Sociedad de Fútbol",
-   "exterieur": "CA Osasuna",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2027-01-03-real_sociedad_de_futbol-ca_osasuna"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2027-01-03T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Levante UD",
-   "exterieur": "Valencia",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2027-01-03-levante_ud-valencia"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2027-01-03T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Real Racing Club de Santander",
-   "exterieur": "Athletic Club",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2027-01-03-real_racing_club_de_santander-athletic_club"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2027-01-03T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Málaga",
-   "exterieur": "Elche",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2027-01-03-malaga-elche"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2027-01-03T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Real Betis Balompié",
-   "exterieur": "Deportivo Alavés",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2027-01-03-real_betis_balompie-deportivo_alaves"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2027-01-03T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Celta de Vigo",
-   "exterieur": "Deportivo La Coruña",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2027-01-03-celta_de_vigo-deportivo_la_coruna"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2027-01-03T00:00:00Z",
+   "date": "2027-01-02T20:00:00Z",
    "heure_inconnue": false,
    "domicile": "RCD Espanyol de Barcelona",
    "exterieur": "Barcelone",
    "diffuseur": "DAZN",
    "note": "ou Disney+",
    "source": "football-data",
-   "id": "foot-2027-01-03-rcd_espanyol_de_barcelona-barcelone"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2027-01-03T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Villarreal",
-   "exterieur": "Sevilla",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2027-01-03-villarreal-sevilla"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2027-01-03T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Rayo Vallecano de Madrid",
-   "exterieur": "Atlético",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2027-01-03-rayo_vallecano_de_madrid-atletico"
+   "id": "foot-2027-01-02-rcd_espanyol_de_barcelona-barcelone"
   },
   {
    "sport": "foot",
@@ -2439,6 +2331,18 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2027-01-03-inter-sassuolo_calcio"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-01-03T13:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Villarreal",
+   "exterieur": "Sevilla",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-01-03-villarreal-sevilla"
   },
   {
    "sport": "foot",
@@ -2490,6 +2394,18 @@
   },
   {
    "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-01-03T15:15:00Z",
+   "heure_inconnue": false,
+   "domicile": "Real Madrid",
+   "exterieur": "Getafe",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-01-03-real_madrid-getafe"
+  },
+  {
+   "sport": "foot",
    "competition": "L1",
    "date": "2027-01-03T16:15:00Z",
    "heure_inconnue": false,
@@ -2538,6 +2454,30 @@
   },
   {
    "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-01-03T17:30:00Z",
+   "heure_inconnue": false,
+   "domicile": "Real Racing Club de Santander",
+   "exterieur": "Athletic Club",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-01-03-real_racing_club_de_santander-athletic_club"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-01-03T17:30:00Z",
+   "heure_inconnue": false,
+   "domicile": "Málaga",
+   "exterieur": "Elche",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-01-03-malaga-elche"
+  },
+  {
+   "sport": "foot",
    "competition": "SA",
    "date": "2027-01-03T19:45:00Z",
    "heure_inconnue": false,
@@ -2559,6 +2499,30 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2027-01-03-lens-psg"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-01-03T20:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Celta de Vigo",
+   "exterieur": "Deportivo La Coruña",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-01-03-celta_de_vigo-deportivo_la_coruna"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-01-04T20:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Real Betis Balompié",
+   "exterieur": "Deportivo Alavés",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-01-04-real_betis_balompie-deportivo_alaves"
   },
   {
    "sport": "foot",

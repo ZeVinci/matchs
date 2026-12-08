@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-06T23:24:01Z",
+ "genere": "2026-12-08T05:41:42Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "787 matchs",
+  "football-data": "784 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -352,42 +352,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-12-07T17:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Venezia",
-   "exterieur": "Sassuolo Calcio",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-07-venezia-sassuolo_calcio"
-  },
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-12-07T19:45:00Z",
-   "heure_inconnue": false,
-   "domicile": "Fiorentina",
-   "exterieur": "Cagliari Calcio",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-07-fiorentina-cagliari_calcio"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-07T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Sevilla",
-   "exterieur": "Málaga",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-07-sevilla-malaga"
-  },
   {
    "sport": "foot",
    "competition": "C1",

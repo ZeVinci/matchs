@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-08T05:41:42Z",
+ "genere": "2026-12-08T22:25:47Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "784 matchs",
+  "football-data": "775 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -352,114 +352,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-08T17:45:00Z",
-   "heure_inconnue": false,
-   "domicile": "Villarreal",
-   "exterieur": "Sabah FK",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-08-villarreal-sabah_fk"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-08T17:45:00Z",
-   "heure_inconnue": false,
-   "domicile": "Viking FK",
-   "exterieur": "Feyenoord Rotterdam",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-08-viking_fk-feyenoord_rotterdam"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-08T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Barcelone",
-   "exterieur": "Manchester City",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-08-barcelone-manchester_city"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-08T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Aston Villa",
-   "exterieur": "PSG",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-08-aston_villa-psg"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-08T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Bayern",
-   "exterieur": "SK Slavia Praha",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-08-bayern-sk_slavia_praha"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-08T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Naples",
-   "exterieur": "Club Brugge",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-08-naples-club_brugge"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-08T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Roma",
-   "exterieur": "Sporting Clube de Portugal",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-08-roma-sporting_clube_de_portugal"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-08T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Manchester United",
-   "exterieur": "RB Leipzig",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-08-manchester_united-rb_leipzig"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-08T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "PAE AEK",
-   "exterieur": "Galatasaray SK",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-08-pae_aek-galatasaray_sk"
-  },
   {
    "sport": "foot",
    "competition": "C1",

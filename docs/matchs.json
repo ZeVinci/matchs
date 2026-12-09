@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-08T22:25:47Z",
+ "genere": "2026-12-09T18:59:14Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "775 matchs",
+  "football-data": "772 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -352,42 +352,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-09T17:45:00Z",
-   "heure_inconnue": false,
-   "domicile": "Real Betis Balompié",
-   "exterieur": "Côme",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-09-real_betis_balompie-come"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-09T17:45:00Z",
-   "heure_inconnue": false,
-   "domicile": "ŠK Slovan Bratislava",
-   "exterieur": "FK Shakhtar Donetsk",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-09-sk_slovan_bratislava-fk_shakhtar_donetsk"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-09T19:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Rayo Vallecano de Madrid",
-   "exterieur": "Athletic Club",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-09-rayo_vallecano_de_madrid-athletic_club"
-  },
   {
    "sport": "foot",
    "competition": "C1",

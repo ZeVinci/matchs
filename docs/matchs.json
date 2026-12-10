@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-09T18:59:14Z",
+ "genere": "2026-12-10T20:55:46Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "772 matchs",
+  "football-data": "765 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -352,90 +352,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-09T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Arsenal",
-   "exterieur": "Real Madrid",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-09-arsenal-real_madrid"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-09T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Dortmund",
-   "exterieur": "Inter",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-09-dortmund-inter"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-09T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "PSV",
-   "exterieur": "Atlético",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-09-psv-atletico"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-09T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Liverpool",
-   "exterieur": "Porto",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-09-liverpool-porto"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-09T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Lens",
-   "exterieur": "FK Bodø/Glimt",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-09-lens-fk_bod_glimt"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-09T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "LASK Linz",
-   "exterieur": "Fenerbahçe SK",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-09-lask_linz-fenerbahce_sk"
-  },
-  {
-   "sport": "foot",
-   "competition": "C1",
-   "date": "2026-12-09T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Stuttgart",
-   "exterieur": "Lille",
-   "diffuseur": "Canal+",
-   "note": "chaîne exacte à confirmer",
-   "source": "football-data",
-   "id": "foot-2026-12-09-stuttgart-lille"
-  },
   {
    "sport": "foot",
    "competition": "BL1",

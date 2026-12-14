@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-13T19:57:28Z",
+ "genere": "2026-12-14T22:43:06Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "773 matchs",
+  "football-data": "766 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -292,6 +292,8 @@
     "Sampdoria",
     "Sassuolo",
     "Sudtirol",
+    "TBD Away",
+    "TBD Home",
     "Torino",
     "Udinese",
     "Union Brescia",
@@ -352,54 +354,6 @@
  "matchs": [
   {
    "sport": "foot",
-   "competition": "L1",
-   "date": "2026-12-13T19:45:00Z",
-   "heure_inconnue": false,
-   "domicile": "Lyon",
-   "exterieur": "Marseille",
-   "diffuseur": "Ligue 1+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-13-lyon-marseille"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-13T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Real Madrid",
-   "exterieur": "CA Osasuna",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-13-real_madrid-ca_osasuna"
-  },
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-12-14T17:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Atalanta",
-   "exterieur": "Genoa",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-14-atalanta-genoa"
-  },
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-12-14T19:45:00Z",
-   "heure_inconnue": false,
-   "domicile": "Juventus",
-   "exterieur": "Monza",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-14-juventus-monza"
-  },
-  {
-   "sport": "foot",
    "competition": "LIGA",
    "date": "2026-12-14T20:00:00Z",
    "heure_inconnue": false,
@@ -409,18 +363,6 @@
    "note": "ou Disney+",
    "source": "football-data",
    "id": "foot-2026-12-14-rcd_espanyol_de_barcelona-celta_de_vigo"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-14T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Hull City",
-   "exterieur": "Tottenham",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-14-hull_city-tottenham"
   },
   {
    "sport": "foot",

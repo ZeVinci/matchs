@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-14T22:43:06Z",
+ "genere": "2026-12-16T01:14:20Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "766 matchs",
+  "football-data": "765 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -292,8 +292,6 @@
     "Sampdoria",
     "Sassuolo",
     "Sudtirol",
-    "TBD Away",
-    "TBD Home",
     "Torino",
     "Udinese",
     "Union Brescia",
@@ -352,18 +350,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-14T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "RCD Espanyol de Barcelona",
-   "exterieur": "Celta de Vigo",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-14-rcd_espanyol_de_barcelona-celta_de_vigo"
-  },
   {
    "sport": "foot",
    "competition": "SA",

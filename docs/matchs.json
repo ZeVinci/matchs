@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-16T23:26:42Z",
+ "genere": "2026-12-18T11:21:41Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "765 matchs",
+  "football-data": "783 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -3808,6 +3808,18 @@
   },
   {
    "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-01-29T19:30:00Z",
+   "heure_inconnue": false,
+   "domicile": "Augsburg",
+   "exterieur": "Eintracht Frankfurt",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-01-29-augsburg-eintracht_frankfurt"
+  },
+  {
+   "sport": "foot",
    "competition": "L1",
    "date": "2027-01-29T19:45:00Z",
    "heure_inconnue": false,
@@ -3820,8 +3832,20 @@
   },
   {
    "sport": "foot",
+   "competition": "PL",
+   "date": "2027-01-30T12:30:00Z",
+   "heure_inconnue": false,
+   "domicile": "Liverpool",
+   "exterieur": "Everton",
+   "diffuseur": "Canal+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-01-30-liverpool-everton"
+  },
+  {
+   "sport": "foot",
    "competition": "BL1",
-   "date": "2027-01-30T00:00:00Z",
+   "date": "2027-01-30T14:30:00Z",
    "heure_inconnue": false,
    "domicile": "07 Elversberg",
    "exterieur": "Borussia Mönchengladbach",
@@ -3833,19 +3857,7 @@
   {
    "sport": "foot",
    "competition": "BL1",
-   "date": "2027-01-30T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Augsburg",
-   "exterieur": "Eintracht Frankfurt",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2027-01-30-augsburg-eintracht_frankfurt"
-  },
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2027-01-30T00:00:00Z",
+   "date": "2027-01-30T14:30:00Z",
    "heure_inconnue": false,
    "domicile": "FSV Mainz 05",
    "exterieur": "Hamburger SV",
@@ -3857,7 +3869,7 @@
   {
    "sport": "foot",
    "competition": "BL1",
-   "date": "2027-01-30T00:00:00Z",
+   "date": "2027-01-30T14:30:00Z",
    "heure_inconnue": false,
    "domicile": "RB Leipzig",
    "exterieur": "Werder Bremen",
@@ -3869,31 +3881,7 @@
   {
    "sport": "foot",
    "competition": "BL1",
-   "date": "2027-01-30T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Köln",
-   "exterieur": "Stuttgart",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2027-01-30-koln-stuttgart"
-  },
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2027-01-30T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Union Berlin",
-   "exterieur": "Leverkusen",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2027-01-30-union_berlin-leverkusen"
-  },
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2027-01-30T00:00:00Z",
+   "date": "2027-01-30T14:30:00Z",
    "heure_inconnue": false,
    "domicile": "SC Freiburg",
    "exterieur": "SC Paderborn 07",
@@ -3901,42 +3889,6 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2027-01-30-sc_freiburg-sc_paderborn_07"
-  },
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2027-01-30T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Dortmund",
-   "exterieur": "1899 Hoffenheim",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2027-01-30-dortmund-1899_hoffenheim"
-  },
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2027-01-30T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Bayern",
-   "exterieur": "Schalke 04",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2027-01-30-bayern-schalke_04"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2027-01-30T12:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Liverpool",
-   "exterieur": "Everton",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2027-01-30-liverpool-everton"
   },
   {
    "sport": "foot",
@@ -3973,6 +3925,18 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2027-01-30-monaco-psg"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-01-30T17:30:00Z",
+   "heure_inconnue": false,
+   "domicile": "Bayern",
+   "exterieur": "Schalke 04",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-01-30-bayern-schalke_04"
   },
   {
    "sport": "foot",
@@ -4336,6 +4300,18 @@
   },
   {
    "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-01-31T14:30:00Z",
+   "heure_inconnue": false,
+   "domicile": "Union Berlin",
+   "exterieur": "Leverkusen",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-01-31-union_berlin-leverkusen"
+  },
+  {
+   "sport": "foot",
    "competition": "L1",
    "date": "2027-01-31T16:15:00Z",
    "heure_inconnue": false,
@@ -4348,6 +4324,18 @@
   },
   {
    "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-01-31T16:30:00Z",
+   "heure_inconnue": false,
+   "domicile": "Dortmund",
+   "exterieur": "1899 Hoffenheim",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-01-31-dortmund-1899_hoffenheim"
+  },
+  {
+   "sport": "foot",
    "competition": "PL",
    "date": "2027-01-31T16:30:00Z",
    "heure_inconnue": false,
@@ -4357,6 +4345,18 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2027-01-31-manchester_city-arsenal"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-01-31T18:30:00Z",
+   "heure_inconnue": false,
+   "domicile": "Köln",
+   "exterieur": "Stuttgart",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-01-31-koln-stuttgart"
   },
   {
    "sport": "foot",
@@ -9613,6 +9613,222 @@
    "note": "ou Disney+",
    "source": "football-data",
    "id": "foot-2027-04-11-atletico-levante_ud"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "AJ Auxerre",
+   "exterieur": "Lorient",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-aj_auxerre-lorient"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Stade Brestois 29",
+   "exterieur": "Le Mans",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-stade_brestois_29-le_mans"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Monaco",
+   "exterieur": "Strasbourg Alsace",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-monaco-strasbourg_alsace"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Angers SCO",
+   "exterieur": "Lyon",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-angers_sco-lyon"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Lens",
+   "exterieur": "Nice",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-lens-nice"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Rennes",
+   "exterieur": "ES Troyes AC",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-rennes-es_troyes_ac"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Le Havre AC",
+   "exterieur": "Marseille",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-le_havre_ac-marseille"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "PSG",
+   "exterieur": "Lille",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-psg-lille"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Toulouse",
+   "exterieur": "Paris",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-toulouse-paris"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Leverkusen",
+   "exterieur": "Werder Bremen",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-leverkusen-werder_bremen"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Eintracht Frankfurt",
+   "exterieur": "Borussia Mönchengladbach",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-eintracht_frankfurt-borussia_monchengladbach"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Union Berlin",
+   "exterieur": "Stuttgart",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-union_berlin-stuttgart"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Bayern",
+   "exterieur": "1899 Hoffenheim",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-bayern-1899_hoffenheim"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Schalke 04",
+   "exterieur": "Hamburger SV",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-schalke_04-hamburger_sv"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "07 Elversberg",
+   "exterieur": "SC Paderborn 07",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-07_elversberg-sc_paderborn_07"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Augsburg",
+   "exterieur": "Dortmund",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-augsburg-dortmund"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "SC Freiburg",
+   "exterieur": "FSV Mainz 05",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-sc_freiburg-fsv_mainz_05"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-17T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "RB Leipzig",
+   "exterieur": "Köln",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-17-rb_leipzig-koln"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-19T10:47:55Z",
+ "genere": "2026-12-19T15:55:23Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "810 matchs",
+  "football-data": "799 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -350,138 +350,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-19T12:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Brentford",
-   "exterieur": "Newcastle",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-19-brentford-newcastle"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-19T13:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Sevilla",
-   "exterieur": "Real Racing Club de Santander",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-19-sevilla-real_racing_club_de_santander"
-  },
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-12-19T14:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Sassuolo Calcio",
-   "exterieur": "Parma Calcio",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-19-sassuolo_calcio-parma_calcio"
-  },
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2026-12-19T14:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "07 Elversberg",
-   "exterieur": "Hamburger SV",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-19-07_elversberg-hamburger_sv"
-  },
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2026-12-19T14:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Leverkusen",
-   "exterieur": "Eintracht Frankfurt",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-19-leverkusen-eintracht_frankfurt"
-  },
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2026-12-19T14:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "FSV Mainz 05",
-   "exterieur": "Köln",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-19-fsv_mainz_05-koln"
-  },
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2026-12-19T14:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Augsburg",
-   "exterieur": "SC Paderborn 07",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-19-augsburg-sc_paderborn_07"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-19T15:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Leeds United",
-   "exterieur": "Fulham",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-19-leeds_united-fulham"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-19T15:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Manchester City",
-   "exterieur": "Hull City",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-19-manchester_city-hull_city"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-19T15:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "AFC Bournemouth",
-   "exterieur": "Coventry City",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-19-afc_bournemouth-coventry_city"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-19T15:15:00Z",
-   "heure_inconnue": false,
-   "domicile": "Valencia",
-   "exterieur": "RCD Espanyol de Barcelona",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-19-valencia-rcd_espanyol_de_barcelona"
-  },
   {
    "sport": "foot",
    "competition": "SA",

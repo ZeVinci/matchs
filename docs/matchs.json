@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-20T10:51:32Z",
+ "genere": "2026-12-20T16:10:19Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "798 matchs",
+  "football-data": "784 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -350,114 +350,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-12-20T11:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Fiorentina",
-   "exterieur": "Bologne",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-20-fiorentina-bologne"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T13:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Rayo Vallecano de Madrid",
-   "exterieur": "Málaga",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-rayo_vallecano_de_madrid-malaga"
-  },
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-12-20T14:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Torino",
-   "exterieur": "Cagliari Calcio",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-20-torino-cagliari_calcio"
-  },
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-12-20T14:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Venezia",
-   "exterieur": "Monza",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-20-venezia-monza"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-20T14:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Brighton & Hove Albion",
-   "exterieur": "Ipswich Town",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-20-brighton_hove_albion-ipswich_town"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-20T14:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Nottingham Forest",
-   "exterieur": "Everton",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-20-nottingham_forest-everton"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-20T14:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Sunderland",
-   "exterieur": "Crystal Palace",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-20-sunderland-crystal_palace"
-  },
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2026-12-20T14:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "SC Freiburg",
-   "exterieur": "Stuttgart",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-20-sc_freiburg-stuttgart"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T15:15:00Z",
-   "heure_inconnue": false,
-   "domicile": "Celta de Vigo",
-   "exterieur": "Atlético",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-celta_de_vigo-atletico"
-  },
   {
    "sport": "foot",
    "competition": "BL1",

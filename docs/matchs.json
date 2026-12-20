@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-20T16:10:19Z",
+ "genere": "2026-12-20T20:35:01Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "784 matchs",
+  "football-data": "781 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -350,90 +350,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2026-12-20T16:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Union Berlin",
-   "exterieur": "1899 Hoffenheim",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-20-union_berlin-1899_hoffenheim"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-20T16:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Arsenal",
-   "exterieur": "Manchester United",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-20-arsenal-manchester_united"
-  },
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-12-20T17:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Genoa",
-   "exterieur": "Udinese Calcio",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-20-genoa-udinese_calcio"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T17:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Getafe",
-   "exterieur": "Levante UD",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-getafe-levante_ud"
-  },
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T17:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Deportivo Alavés",
-   "exterieur": "Elche",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-deportivo_alaves-elche"
-  },
-  {
-   "sport": "foot",
-   "competition": "BL1",
-   "date": "2026-12-20T18:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Schalke 04",
-   "exterieur": "Borussia Mönchengladbach",
-   "diffuseur": "beIN Sports",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-20-schalke_04-borussia_monchengladbach"
-  },
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2026-12-20T19:45:00Z",
-   "heure_inconnue": false,
-   "domicile": "Atalanta",
-   "exterieur": "Naples",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-20-atalanta-naples"
-  },
   {
    "sport": "foot",
    "competition": "LIGA",

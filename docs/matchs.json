@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-20T20:35:01Z",
+ "genere": "2026-12-21T13:00:27Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "781 matchs",
+  "football-data": "776 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -350,18 +350,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-20T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Deportivo La Coruña",
-   "exterieur": "Real Madrid",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-20-deportivo_la_coruna-real_madrid"
-  },
   {
    "sport": "foot",
    "competition": "LIGA",

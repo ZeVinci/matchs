@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-21T13:00:27Z",
+ "genere": "2026-12-21T23:35:41Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "776 matchs",
+  "football-data": "774 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -350,30 +350,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "LIGA",
-   "date": "2026-12-21T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Athletic Club",
-   "exterieur": "Real Betis Balompié",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2026-12-21-athletic_club-real_betis_balompie"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-21T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Chelsea",
-   "exterieur": "Aston Villa",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-21-chelsea-aston_villa"
-  },
   {
    "sport": "foot",
    "competition": "PL",

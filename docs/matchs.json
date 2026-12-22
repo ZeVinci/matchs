@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-22T12:43:08Z",
+ "genere": "2026-12-22T21:59:39Z",
  "sources": {
   "manuel": "8 matchs",
   "football-data": "784 matchs",
@@ -1432,18 +1432,6 @@
   },
   {
    "sport": "foot",
-   "competition": "LIGA",
-   "date": "2027-01-09T17:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Valencia",
-   "exterieur": "Málaga",
-   "diffuseur": "DAZN",
-   "note": "ou Disney+",
-   "source": "football-data",
-   "id": "foot-2027-01-09-valencia-malaga"
-  },
-  {
-   "sport": "foot",
    "competition": "BL1",
    "date": "2027-01-09T17:30:00Z",
    "heure_inconnue": false,
@@ -1549,6 +1537,18 @@
    "note": "ou Disney+",
    "source": "football-data",
    "id": "foot-2027-01-10-rcd_espanyol_de_barcelona-real_betis_balompie"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-01-10T15:15:00Z",
+   "heure_inconnue": false,
+   "domicile": "Valencia",
+   "exterieur": "Málaga",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-01-10-valencia-malaga"
   },
   {
    "sport": "foot",

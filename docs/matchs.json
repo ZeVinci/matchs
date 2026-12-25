@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-23T21:56:29Z",
+ "genere": "2026-12-25T12:15:51Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "784 matchs",
+  "football-data": "802 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -9841,6 +9841,222 @@
    "note": "ou Disney+",
    "source": "football-data",
    "id": "foot-2027-04-21-rcd_espanyol_de_barcelona-real_sociedad_de_futbol"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Paris",
+   "exterieur": "Lens",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-paris-lens"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Marseille",
+   "exterieur": "AJ Auxerre",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-marseille-aj_auxerre"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Lille",
+   "exterieur": "Monaco",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-lille-monaco"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Lorient",
+   "exterieur": "PSG",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-lorient-psg"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "ES Troyes AC",
+   "exterieur": "Toulouse",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-es_troyes_ac-toulouse"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Nice",
+   "exterieur": "Angers SCO",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-nice-angers_sco"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Lyon",
+   "exterieur": "Stade Brestois 29",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-lyon-stade_brestois_29"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Le Mans",
+   "exterieur": "Le Havre AC",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-le_mans-le_havre_ac"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Strasbourg Alsace",
+   "exterieur": "Rennes",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-strasbourg_alsace-rennes"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Werder Bremen",
+   "exterieur": "Bayern",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-werder_bremen-bayern"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Köln",
+   "exterieur": "FSV Mainz 05",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-koln-fsv_mainz_05"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Hamburger SV",
+   "exterieur": "07 Elversberg",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-hamburger_sv-07_elversberg"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Dortmund",
+   "exterieur": "RB Leipzig",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-dortmund-rb_leipzig"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "1899 Hoffenheim",
+   "exterieur": "Union Berlin",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-1899_hoffenheim-union_berlin"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "SC Paderborn 07",
+   "exterieur": "Augsburg",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-sc_paderborn_07-augsburg"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Stuttgart",
+   "exterieur": "SC Freiburg",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-stuttgart-sc_freiburg"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Borussia Mönchengladbach",
+   "exterieur": "Schalke 04",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-borussia_monchengladbach-schalke_04"
+  },
+  {
+   "sport": "foot",
+   "competition": "BL1",
+   "date": "2027-04-24T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Eintracht Frankfurt",
+   "exterieur": "Leverkusen",
+   "diffuseur": "beIN Sports",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-eintracht_frankfurt-leverkusen"
   }
  ]
 }

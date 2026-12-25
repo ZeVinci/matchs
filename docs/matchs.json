@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-25T12:15:51Z",
+ "genere": "2026-12-25T21:57:33Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "802 matchs",
+  "football-data": "812 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -10057,6 +10057,126 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2027-04-24-eintracht_frankfurt-leverkusen"
+  },
+  {
+   "sport": "foot",
+   "competition": "PL",
+   "date": "2027-04-24T14:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Chelsea",
+   "exterieur": "Manchester City",
+   "diffuseur": "Canal+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-chelsea-manchester_city"
+  },
+  {
+   "sport": "foot",
+   "competition": "PL",
+   "date": "2027-04-24T14:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "AFC Bournemouth",
+   "exterieur": "Arsenal",
+   "diffuseur": "Canal+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-afc_bournemouth-arsenal"
+  },
+  {
+   "sport": "foot",
+   "competition": "PL",
+   "date": "2027-04-24T14:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Tottenham",
+   "exterieur": "Hull City",
+   "diffuseur": "Canal+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-tottenham-hull_city"
+  },
+  {
+   "sport": "foot",
+   "competition": "PL",
+   "date": "2027-04-24T14:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Manchester United",
+   "exterieur": "Crystal Palace",
+   "diffuseur": "Canal+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-manchester_united-crystal_palace"
+  },
+  {
+   "sport": "foot",
+   "competition": "PL",
+   "date": "2027-04-24T14:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Everton",
+   "exterieur": "Brighton & Hove Albion",
+   "diffuseur": "Canal+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-everton-brighton_hove_albion"
+  },
+  {
+   "sport": "foot",
+   "competition": "PL",
+   "date": "2027-04-24T14:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Nottingham Forest",
+   "exterieur": "Sunderland",
+   "diffuseur": "Canal+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-nottingham_forest-sunderland"
+  },
+  {
+   "sport": "foot",
+   "competition": "PL",
+   "date": "2027-04-24T14:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Newcastle",
+   "exterieur": "Ipswich Town",
+   "diffuseur": "Canal+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-newcastle-ipswich_town"
+  },
+  {
+   "sport": "foot",
+   "competition": "PL",
+   "date": "2027-04-24T14:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Aston Villa",
+   "exterieur": "Coventry City",
+   "diffuseur": "Canal+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-aston_villa-coventry_city"
+  },
+  {
+   "sport": "foot",
+   "competition": "PL",
+   "date": "2027-04-24T14:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Brentford",
+   "exterieur": "Fulham",
+   "diffuseur": "Canal+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-brentford-fulham"
+  },
+  {
+   "sport": "foot",
+   "competition": "PL",
+   "date": "2027-04-24T14:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Leeds United",
+   "exterieur": "Liverpool",
+   "diffuseur": "Canal+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-24-leeds_united-liverpool"
   }
  ]
 }

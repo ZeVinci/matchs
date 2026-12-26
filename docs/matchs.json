@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-26T11:42:49Z",
+ "genere": "2026-12-26T20:55:34Z",
  "sources": {
   "manuel": "8 matchs",
   "football-data": "822 matchs",
@@ -350,78 +350,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-26T12:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Aston Villa",
-   "exterieur": "Leeds United",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-26-aston_villa-leeds_united"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-26T15:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Everton",
-   "exterieur": "Sunderland",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-26-everton-sunderland"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-26T15:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Fulham",
-   "exterieur": "Brighton & Hove Albion",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-26-fulham-brighton_hove_albion"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-26T15:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Tottenham",
-   "exterieur": "AFC Bournemouth",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-26-tottenham-afc_bournemouth"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-26T15:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Ipswich Town",
-   "exterieur": "Brentford",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-26-ipswich_town-brentford"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-26T17:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Hull City",
-   "exterieur": "Liverpool",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-26-hull_city-liverpool"
-  },
   {
    "sport": "foot",
    "competition": "PL",

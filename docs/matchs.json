@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-25T21:57:33Z",
+ "genere": "2026-12-26T11:42:49Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "812 matchs",
+  "football-data": "822 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -10177,6 +10177,126 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2027-04-24-leeds_united-liverpool"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-04-25T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Frosinone Calcio",
+   "exterieur": "Roma",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-25-frosinone_calcio-roma"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-04-25T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Cagliari Calcio",
+   "exterieur": "Monza",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-25-cagliari_calcio-monza"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-04-25T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Naples",
+   "exterieur": "Udinese Calcio",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-25-naples-udinese_calcio"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-04-25T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Parma Calcio",
+   "exterieur": "Atalanta",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-25-parma_calcio-atalanta"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-04-25T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Lazio",
+   "exterieur": "Côme",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-25-lazio-come"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-04-25T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Juventus",
+   "exterieur": "Fiorentina",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-25-juventus-fiorentina"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-04-25T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Genoa",
+   "exterieur": "Sassuolo Calcio",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-25-genoa-sassuolo_calcio"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-04-25T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Lecce",
+   "exterieur": "Milan",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-25-lecce-milan"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-04-25T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Venezia",
+   "exterieur": "Torino",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-25-venezia-torino"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-04-25T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Inter",
+   "exterieur": "Bologne",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-04-25-inter-bologne"
   }
  ]
 }

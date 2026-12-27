@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-26T20:55:34Z",
+ "genere": "2026-12-27T11:49:55Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "822 matchs",
+  "football-data": "815 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -350,18 +350,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-26T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Newcastle",
-   "exterieur": "Manchester City",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-26-newcastle-manchester_city"
-  },
   {
    "sport": "foot",
    "competition": "PL",

@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-27T11:49:55Z",
+ "genere": "2026-12-27T21:27:17Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "815 matchs",
+  "football-data": "812 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -350,42 +350,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-27T14:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Coventry City",
-   "exterieur": "Chelsea",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-27-coventry_city-chelsea"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-27T16:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Manchester United",
-   "exterieur": "Nottingham Forest",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-27-manchester_united-nottingham_forest"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-27T19:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Crystal Palace",
-   "exterieur": "Arsenal",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-27-crystal_palace-arsenal"
-  },
   {
    "sport": "foot",
    "competition": "PL",

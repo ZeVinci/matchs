@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-29T22:43:30Z",
+ "genere": "2026-12-30T22:46:54Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "809 matchs",
+  "football-data": "802 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -350,90 +350,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-30T19:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Fulham",
-   "exterieur": "Arsenal",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-30-fulham-arsenal"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-30T19:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Coventry City",
-   "exterieur": "Brentford",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-30-coventry_city-brentford"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-30T19:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Newcastle",
-   "exterieur": "Nottingham Forest",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-30-newcastle-nottingham_forest"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-30T19:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Manchester United",
-   "exterieur": "Sunderland",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-30-manchester_united-sunderland"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-30T19:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Crystal Palace",
-   "exterieur": "AFC Bournemouth",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-30-crystal_palace-afc_bournemouth"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-30T20:15:00Z",
-   "heure_inconnue": false,
-   "domicile": "Aston Villa",
-   "exterieur": "Liverpool",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-30-aston_villa-liverpool"
-  },
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2026-12-30T20:15:00Z",
-   "heure_inconnue": false,
-   "domicile": "Ipswich Town",
-   "exterieur": "Chelsea",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2026-12-30-ipswich_town-chelsea"
-  },
   {
    "sport": "foot",
    "competition": "PL",

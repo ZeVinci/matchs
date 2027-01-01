@@ -1,8 +1,8 @@
 {
- "genere": "2026-12-30T22:46:54Z",
+ "genere": "2027-01-01T13:41:18Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "802 matchs",
+  "football-data": "811 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -10057,6 +10057,114 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2027-04-25-inter-bologne"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-05-01T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Strasbourg Alsace",
+   "exterieur": "Lille",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-01-strasbourg_alsace-lille"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-05-01T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Monaco",
+   "exterieur": "Lorient",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-01-monaco-lorient"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-05-01T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "ES Troyes AC",
+   "exterieur": "Stade Brestois 29",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-01-es_troyes_ac-stade_brestois_29"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-05-01T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Lens",
+   "exterieur": "Le Mans",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-01-lens-le_mans"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-05-01T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "PSG",
+   "exterieur": "Angers SCO",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-01-psg-angers_sco"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-05-01T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Le Havre AC",
+   "exterieur": "Paris",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-01-le_havre_ac-paris"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-05-01T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "AJ Auxerre",
+   "exterieur": "Lyon",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-01-aj_auxerre-lyon"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-05-01T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Rennes",
+   "exterieur": "Nice",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-01-rennes-nice"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-05-01T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Toulouse",
+   "exterieur": "Marseille",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-01-toulouse-marseille"
   }
  ]
 }

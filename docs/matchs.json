@@ -1,8 +1,8 @@
 {
- "genere": "2027-01-01T22:46:17Z",
+ "genere": "2027-01-02T12:16:56Z",
  "sources": {
   "manuel": "8 matchs",
-  "football-data": "821 matchs",
+  "football-data": "839 matchs",
   "espn": "0 matchs, échecs : uefa.champions, uefa.europa, ita.1, ita.coppa_italia, fra.1, esp.1, ger.1, eng.1, uefa.nations, uefa.euroq, fifa.friendly, 180659 → HTTP 400"
  },
  "competitions": {
@@ -350,30 +350,6 @@
   }
  },
  "matchs": [
-  {
-   "sport": "foot",
-   "competition": "PL",
-   "date": "2027-01-01T20:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Leeds United",
-   "exterieur": "Everton",
-   "diffuseur": "Canal+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2027-01-01-leeds_united-everton"
-  },
-  {
-   "sport": "foot",
-   "competition": "SA",
-   "date": "2027-01-02T11:30:00Z",
-   "heure_inconnue": false,
-   "domicile": "Cagliari Calcio",
-   "exterieur": "Genoa",
-   "diffuseur": "DAZN",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2027-01-02-cagliari_calcio-genoa"
-  },
   {
    "sport": "foot",
    "competition": "PL",
@@ -4387,60 +4363,12 @@
    "competition": "L1",
    "date": "2027-02-13T00:00:00Z",
    "heure_inconnue": false,
-   "domicile": "Paris",
-   "exterieur": "ES Troyes AC",
-   "diffuseur": "Ligue 1+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2027-02-13-paris-es_troyes_ac"
-  },
-  {
-   "sport": "foot",
-   "competition": "L1",
-   "date": "2027-02-13T00:00:00Z",
-   "heure_inconnue": false,
    "domicile": "Le Mans",
    "exterieur": "PSG",
    "diffuseur": "Ligue 1+",
    "note": "",
    "source": "football-data",
    "id": "foot-2027-02-13-le_mans-psg"
-  },
-  {
-   "sport": "foot",
-   "competition": "L1",
-   "date": "2027-02-13T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Lorient",
-   "exterieur": "Le Havre AC",
-   "diffuseur": "Ligue 1+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2027-02-13-lorient-le_havre_ac"
-  },
-  {
-   "sport": "foot",
-   "competition": "L1",
-   "date": "2027-02-13T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "AJ Auxerre",
-   "exterieur": "Strasbourg Alsace",
-   "diffuseur": "Ligue 1+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2027-02-13-aj_auxerre-strasbourg_alsace"
-  },
-  {
-   "sport": "foot",
-   "competition": "L1",
-   "date": "2027-02-13T00:00:00Z",
-   "heure_inconnue": false,
-   "domicile": "Toulouse",
-   "exterieur": "Monaco",
-   "diffuseur": "Ligue 1+",
-   "note": "",
-   "source": "football-data",
-   "id": "foot-2027-02-13-toulouse-monaco"
   },
   {
    "sport": "foot",
@@ -4549,6 +4477,42 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2027-02-13-koln-hamburger_sv"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-02-13T19:45:00Z",
+   "heure_inconnue": false,
+   "domicile": "Paris",
+   "exterieur": "ES Troyes AC",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-02-13-paris-es_troyes_ac"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-02-13T19:45:00Z",
+   "heure_inconnue": false,
+   "domicile": "Lorient",
+   "exterieur": "Le Havre AC",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-02-13-lorient-le_havre_ac"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-02-13T19:45:00Z",
+   "heure_inconnue": false,
+   "domicile": "AJ Auxerre",
+   "exterieur": "Strasbourg Alsace",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-02-13-aj_auxerre-strasbourg_alsace"
   },
   {
    "sport": "foot",
@@ -4789,6 +4753,18 @@
    "note": "ou Disney+",
    "source": "football-data",
    "id": "foot-2027-02-14-real_madrid-athletic_club"
+  },
+  {
+   "sport": "foot",
+   "competition": "L1",
+   "date": "2027-02-14T14:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Toulouse",
+   "exterieur": "Monaco",
+   "diffuseur": "Ligue 1+",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-02-14-toulouse-monaco"
   },
   {
    "sport": "foot",
@@ -10285,6 +10261,246 @@
    "note": "",
    "source": "football-data",
    "id": "foot-2027-05-01-ipswich_town-leeds_united"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Atalanta",
+   "exterieur": "Juventus",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-02-atalanta-juventus"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Torino",
+   "exterieur": "Parma Calcio",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-02-torino-parma_calcio"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Milan",
+   "exterieur": "Lazio",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-02-milan-lazio"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Udinese Calcio",
+   "exterieur": "Genoa",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-02-udinese_calcio-genoa"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Sassuolo Calcio",
+   "exterieur": "Frosinone Calcio",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-02-sassuolo_calcio-frosinone_calcio"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Bologne",
+   "exterieur": "Fiorentina",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-02-bologne-fiorentina"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Côme",
+   "exterieur": "Inter",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-02-come-inter"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Monza",
+   "exterieur": "Venezia",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-02-monza-venezia"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Lecce",
+   "exterieur": "Cagliari Calcio",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-02-lecce-cagliari_calcio"
+  },
+  {
+   "sport": "foot",
+   "competition": "SA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Roma",
+   "exterieur": "Naples",
+   "diffuseur": "DAZN",
+   "note": "",
+   "source": "football-data",
+   "id": "foot-2027-05-02-roma-naples"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Deportivo La Coruña",
+   "exterieur": "Real Racing Club de Santander",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-05-02-deportivo_la_coruna-real_racing_club_de_santander"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Celta de Vigo",
+   "exterieur": "Sevilla",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-05-02-celta_de_vigo-sevilla"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Real Sociedad de Fútbol",
+   "exterieur": "Athletic Club",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-05-02-real_sociedad_de_futbol-athletic_club"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Barcelone",
+   "exterieur": "CA Osasuna",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-05-02-barcelone-ca_osasuna"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Rayo Vallecano de Madrid",
+   "exterieur": "Villarreal",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-05-02-rayo_vallecano_de_madrid-villarreal"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Málaga",
+   "exterieur": "Getafe",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-05-02-malaga-getafe"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Real Betis Balompié",
+   "exterieur": "Valencia",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-05-02-real_betis_balompie-valencia"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Elche",
+   "exterieur": "RCD Espanyol de Barcelona",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-05-02-elche-rcd_espanyol_de_barcelona"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Levante UD",
+   "exterieur": "Real Madrid",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-05-02-levante_ud-real_madrid"
+  },
+  {
+   "sport": "foot",
+   "competition": "LIGA",
+   "date": "2027-05-02T00:00:00Z",
+   "heure_inconnue": false,
+   "domicile": "Atlético",
+   "exterieur": "Deportivo Alavés",
+   "diffuseur": "DAZN",
+   "note": "ou Disney+",
+   "source": "football-data",
+   "id": "foot-2027-05-02-atletico-deportivo_alaves"
   }
  ]
 }
